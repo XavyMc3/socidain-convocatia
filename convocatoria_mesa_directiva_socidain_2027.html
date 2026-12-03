@@ -1,0 +1,1863 @@
+<!DOCTYPE html>
+<html lang="es-BO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Convocatoria Mesa Directiva 2027 — SOCIDAIN Univalle</title>
+  <meta name="description" content="Convocatoria voluntaria para conformar la Mesa Directiva 2027 de SOCIDAIN (Univalle, Cochabamba), dirigida a estudiantes de 2.º y 4.º semestre.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Urbanist:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --hero-bg: #B3261E;
+      --hero-bg-deep: #8A1B15;
+      --hero-accent: #F2C230;
+      --card-bg: #E9E7E5;
+      --card-bg-alt: #F5F4F3;
+      --page-bg: #FAF9F8;
+      --text-on-hero: #FFFFFF;
+      --text-primary: #1A1A1A;
+      --text-secondary: #7A7A7A;
+      --text-secondary-accessible: #5E5E5E;
+      --data-highlight: #F26A21;
+      --chart-line: #2B2B2B;
+
+      --radius-card: 24px;
+      --radius-pill: 999px;
+      --shadow-soft: 0 12px 32px rgba(26, 26, 26, 0.06);
+      --shadow-hover: 0 20px 44px rgba(26, 26, 26, 0.11);
+      --gutter: 16px;
+      --max-width: 1200px;
+
+      --font-main: 'Outfit', 'Urbanist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --transition: 240ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font-main);
+      background-color: var(--page-bg);
+      color: var(--text-primary);
+      font-size: 15px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--hero-accent);
+      outline-offset: 3px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin-inline: auto;
+      padding-inline: 16px;
+    }
+
+    .grid-12 {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: var(--gutter);
+    }
+
+    /* ================= NAVBAR ================= */
+    .navbar-wrap {
+      position: fixed;
+      top: 16px;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      display: flex;
+      justify-content: center;
+      padding-inline: 12px;
+      pointer-events: none;
+    }
+
+    .navbar {
+      pointer-events: auto;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(26, 26, 26, 0.84);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      padding: 6px 8px 6px 6px;
+      border-radius: var(--radius-pill);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+      max-width: 100%;
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--hero-bg);
+      color: var(--text-on-hero);
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: 0.02em;
+      text-decoration: none;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .nav-brand img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      list-style: none;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .nav-links::-webkit-scrollbar {
+      display: none;
+    }
+
+    .nav-link {
+      display: inline-flex;
+      align-items: center;
+      padding: 8px 14px;
+      border-radius: var(--radius-pill);
+      color: rgba(255, 255, 255, 0.85);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 500;
+      white-space: nowrap;
+      transition: background-color var(--transition), color var(--transition);
+    }
+
+    .nav-link:hover {
+      color: #FFFFFF;
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .nav-link.is-active {
+      background: #FFFFFF;
+      color: var(--text-primary);
+    }
+
+    /* ================= HERO ================= */
+    .hero {
+      position: relative;
+      background-color: var(--hero-bg);
+      background-image:
+        radial-gradient(circle at 85% 20%, rgba(242, 194, 48, 0.22) 0%, transparent 45%),
+        radial-gradient(circle at 12% 88%, rgba(43, 43, 43, 0.35) 0%, transparent 50%),
+        linear-gradient(135deg, var(--hero-bg) 0%, var(--hero-bg-deep) 100%);
+      color: var(--text-on-hero);
+      padding: 112px 0 64px;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+      background-size: 48px 48px;
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 1;
+      align-items: end;
+    }
+
+    .hero-content {
+      grid-column: span 12;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--hero-accent);
+      margin-bottom: 18px;
+    }
+
+    .hero-eyebrow::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--hero-accent);
+    }
+
+    .hero-title {
+      font-weight: 600;
+      font-size: clamp(48px, 8vw, 96px);
+      line-height: 1.0;
+      letter-spacing: -0.03em;
+      color: var(--text-on-hero);
+      margin-bottom: 24px;
+    }
+
+    .hero-title .accent {
+      color: var(--hero-accent);
+    }
+
+    .hero-subtext {
+      font-size: clamp(15px, 2vw, 18px);
+      line-height: 1.5;
+      color: rgba(255, 255, 255, 0.9);
+      max-width: 540px;
+      margin-bottom: 32px;
+      font-weight: 400;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--hero-accent);
+      color: var(--text-primary);
+      font-weight: 600;
+      font-size: 15px;
+      padding: 14px 26px;
+      border-radius: var(--radius-pill);
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: transform var(--transition), box-shadow var(--transition), background-color var(--transition);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.22);
+      background: #f8ce4c;
+    }
+
+    .btn-ghost-hero {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.14);
+      color: #FFFFFF;
+      font-weight: 500;
+      font-size: 14px;
+      padding: 14px 22px;
+      border-radius: var(--radius-pill);
+      text-decoration: none;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      transition: background-color var(--transition);
+    }
+
+    .btn-ghost-hero:hover {
+      background: rgba(255, 255, 255, 0.24);
+    }
+
+    .hero-glass-wrap {
+      grid-column: span 12;
+      margin-top: 24px;
+    }
+
+    .glass-card {
+      background: rgba(255, 255, 255, 0.18);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: var(--radius-card);
+      padding: 24px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.16);
+    }
+
+    .glass-header {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: rgba(255, 255, 255, 0.8);
+      margin-bottom: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .glass-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .glass-metric {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.24);
+    }
+
+    .glass-metric-val {
+      font-size: clamp(20px, 3vw, 28px);
+      font-weight: 300;
+      line-height: 1.1;
+      color: #FFFFFF;
+    }
+
+    .glass-metric-val.highlight {
+      color: var(--hero-accent);
+      font-weight: 500;
+    }
+
+    .glass-metric-label {
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.82);
+    }
+
+    /* ================= SECCIONES GENERALES ================= */
+    .section {
+      padding: 64px 0;
+    }
+
+    .section-header {
+      margin-bottom: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .section-label {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-secondary-accessible);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .section-title {
+      font-size: clamp(28px, 4.5vw, 44px);
+      font-weight: 600;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+    }
+
+    .section-desc {
+      font-size: 15px;
+      color: var(--text-secondary-accessible);
+      max-width: 600px;
+    }
+
+    /* ================= FILTROS DE CARGOS ================= */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .filter-btn {
+      background: var(--card-bg);
+      color: var(--text-primary);
+      border: none;
+      border-radius: var(--radius-pill);
+      padding: 9px 18px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color var(--transition), color var(--transition), transform var(--transition);
+    }
+
+    .filter-btn:hover {
+      background: #DCD9D6;
+    }
+
+    .filter-btn.is-active {
+      background: var(--text-primary);
+      color: #FFFFFF;
+    }
+
+    /* ================= TARJETAS DE CARGOS ================= */
+    .roles-grid {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: var(--gutter);
+    }
+
+    .role-card {
+      grid-column: span 12;
+      background: var(--card-bg);
+      border-radius: var(--radius-card);
+      padding: 24px;
+      border: none;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+      cursor: pointer;
+      text-align: left;
+      font-family: inherit;
+      color: inherit;
+      position: relative;
+      transition: transform var(--transition), box-shadow var(--transition), opacity 260ms ease, background-color var(--transition);
+      opacity: 0;
+      transform: translateY(18px);
+    }
+
+    .role-card.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .role-card:nth-child(even) {
+      background: var(--card-bg-alt);
+    }
+
+    .role-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .role-card.is-hidden {
+      display: none;
+    }
+
+    .role-card.is-suggested {
+      box-shadow: 0 0 0 2.5px var(--data-highlight), var(--shadow-hover);
+    }
+
+    .role-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .role-label-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .role-name-label {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-secondary-accessible);
+      letter-spacing: 0.01em;
+    }
+
+    .role-area-tag {
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+
+    .role-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 14px;
+      background: rgba(26, 26, 26, 0.06);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--chart-line);
+      flex-shrink: 0;
+    }
+
+    .role-metric {
+      font-weight: 300;
+      font-size: clamp(36px, 5vw, 48px);
+      line-height: 1.05;
+      letter-spacing: -0.025em;
+      color: var(--text-primary);
+    }
+
+    .role-summary {
+      font-size: 14px;
+      color: var(--text-primary);
+      line-height: 1.48;
+    }
+
+    .role-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(43, 43, 43, 0.1);
+      flex-wrap: wrap;
+    }
+
+    .role-skill {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .role-skill-label {
+      font-size: 12px;
+      color: var(--text-secondary-accessible);
+    }
+
+    .role-skill-val {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--data-highlight);
+    }
+
+    .role-more {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-primary);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .badge-new {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-primary);
+      background: rgba(242, 194, 48, 0.42);
+      padding: 3px 10px;
+      border-radius: var(--radius-pill);
+      width: fit-content;
+    }
+
+    .badge-suggested {
+      display: none;
+      position: absolute;
+      top: -11px;
+      right: 20px;
+      background: var(--data-highlight);
+      color: #FFFFFF;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+      letter-spacing: 0.02em;
+    }
+
+    .role-card.is-suggested .badge-suggested {
+      display: inline-block;
+    }
+
+    /* ================= INTERACCIÓN: ¿QUÉ CARGO VA CONMIGO? ================= */
+    .quiz-box {
+      background: var(--card-bg-alt);
+      border-radius: var(--radius-card);
+      padding: 28px 22px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .quiz-steps {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: var(--gutter);
+      margin-top: 24px;
+    }
+
+    .quiz-question {
+      grid-column: span 12;
+      background: var(--card-bg);
+      border-radius: 20px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .quiz-q-num {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--data-highlight);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .quiz-q-text {
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--text-primary);
+    }
+
+    .quiz-options {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .quiz-opt {
+      width: 100%;
+      text-align: left;
+      background: #FFFFFF;
+      border: 2px solid transparent;
+      border-radius: 14px;
+      padding: 11px 14px;
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--text-primary);
+      cursor: pointer;
+      transition: border-color var(--transition), background-color var(--transition), transform var(--transition);
+    }
+
+    .quiz-opt:hover {
+      background: var(--page-bg);
+    }
+
+    .quiz-opt[aria-pressed="true"] {
+      border-color: var(--data-highlight);
+      background: #FFF7F2;
+      font-weight: 500;
+    }
+
+    .quiz-result {
+      margin-top: 22px;
+      padding: 20px 24px;
+      border-radius: 20px;
+      background: var(--text-primary);
+      color: #FFFFFF;
+      display: none;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .quiz-result.is-open {
+      display: flex;
+    }
+
+    .quiz-result-label {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--hero-accent);
+    }
+
+    .quiz-result-roles {
+      font-size: clamp(22px, 3vw, 30px);
+      font-weight: 300;
+      line-height: 1.2;
+    }
+
+    .quiz-result-roles strong {
+      font-weight: 600;
+      color: var(--data-highlight);
+    }
+
+    .quiz-result-note {
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    .quiz-result-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .btn-small-light {
+      background: #FFFFFF;
+      color: var(--text-primary);
+      border: none;
+      border-radius: var(--radius-pill);
+      padding: 9px 18px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .btn-small-ghost {
+      background: transparent;
+      color: rgba(255, 255, 255, 0.82);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: var(--radius-pill);
+      padding: 8px 16px;
+      font-family: inherit;
+      font-size: 13px;
+      cursor: pointer;
+    }
+
+    /* ================= PRINCIPIO TRANSVERSAL ================= */
+    .principle-card {
+      background: var(--chart-line);
+      color: #FFFFFF;
+      border-radius: var(--radius-card);
+      padding: 36px 24px;
+      box-shadow: var(--shadow-soft);
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 24px;
+      align-items: center;
+    }
+
+    .principle-main {
+      grid-column: span 12;
+    }
+
+    .principle-kicker {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--hero-accent);
+      margin-bottom: 12px;
+      display: block;
+    }
+
+    .principle-quote {
+      font-size: clamp(24px, 4vw, 38px);
+      font-weight: 300;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+    }
+
+    .principle-quote strong {
+      font-weight: 600;
+      color: var(--hero-accent);
+    }
+
+    .principle-text {
+      font-size: 15px;
+      color: rgba(255, 255, 255, 0.85);
+      max-width: 640px;
+    }
+
+    .principle-side {
+      grid-column: span 12;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 20px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .principle-side-num {
+      font-size: 40px;
+      font-weight: 300;
+      line-height: 1;
+      color: var(--data-highlight);
+    }
+
+    .principle-side-label {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    /* ================= AVISO DE FLEXIBILIDAD ================= */
+    .flex-card {
+      background: var(--card-bg);
+      border-radius: var(--radius-card);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .flex-title {
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .flex-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--data-highlight);
+      flex-shrink: 0;
+    }
+
+    .flex-text {
+      font-size: 14px;
+      color: var(--text-secondary-accessible);
+      max-width: 740px;
+    }
+
+    /* ================= CIERRE Y CTA ================= */
+    .cta-section {
+      padding-bottom: 88px;
+    }
+
+    .cta-card {
+      background: var(--card-bg-alt);
+      border-radius: var(--radius-card);
+      padding: 40px 24px;
+      box-shadow: var(--shadow-soft);
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 24px;
+      align-items: center;
+    }
+
+    .cta-copy {
+      grid-column: span 12;
+    }
+
+    .cta-title {
+      font-size: clamp(28px, 4.5vw, 44px);
+      font-weight: 600;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+
+    .cta-desc {
+      font-size: 15px;
+      color: var(--text-secondary-accessible);
+      max-width: 520px;
+    }
+
+    .cta-actions {
+      grid-column: span 12;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      align-items: flex-start;
+    }
+
+    .cta-instagram-note {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--text-primary);
+      max-width: 360px;
+    }
+
+    .btn-cta-dark {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--hero-bg);
+      color: #FFFFFF;
+      font-weight: 600;
+      font-size: 15px;
+      padding: 15px 26px;
+      border-radius: var(--radius-pill);
+      text-decoration: none;
+      transition: transform var(--transition), background-color var(--transition), box-shadow var(--transition);
+    }
+
+    .btn-cta-dark:hover {
+      background: var(--hero-bg-deep);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 24px rgba(179, 38, 30, 0.25);
+    }
+
+    /* ================= FOOTER ================= */
+    .footer {
+      border-top: 1px solid rgba(26, 26, 26, 0.08);
+      padding: 28px 0 40px;
+      font-size: 13px;
+      color: var(--text-secondary-accessible);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    /* ================= MODAL DETALLE DE CARGO ================= */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: rgba(26, 26, 26, 0.56);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 12px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity var(--transition);
+    }
+
+    .modal-backdrop.is-open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal-panel {
+      background: #FFFFFF;
+      width: 100%;
+      max-width: 560px;
+      border-radius: 26px;
+      padding: 28px 24px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+      transform: translateY(20px);
+      transition: transform var(--transition);
+      max-height: 88vh;
+      overflow-y: auto;
+    }
+
+    .modal-backdrop.is-open .modal-panel {
+      transform: translateY(0);
+    }
+
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+
+    .modal-close {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: none;
+      background: var(--card-bg);
+      color: var(--text-primary);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .modal-close:hover {
+      background: #DCD9D6;
+    }
+
+    .modal-metric {
+      font-size: 40px;
+      font-weight: 300;
+      line-height: 1.05;
+      color: var(--text-primary);
+      margin-bottom: 16px;
+    }
+
+    .modal-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .modal-list li {
+      position: relative;
+      padding-left: 18px;
+      font-size: 15px;
+      color: var(--text-primary);
+    }
+
+    .modal-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--data-highlight);
+    }
+
+    .modal-meta {
+      background: var(--card-bg-alt);
+      border-radius: 16px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 20px;
+    }
+
+    .modal-note {
+      font-size: 13px;
+      color: var(--text-secondary-accessible);
+      background: rgba(242, 194, 48, 0.22);
+      padding: 10px 14px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+
+    /* ================= RESPONSIVE ================= */
+    @media (min-width: 720px) {
+      .container {
+        padding-inline: 24px;
+      }
+
+      .hero {
+        padding: 136px 0 84px;
+      }
+
+      .role-card {
+        grid-column: span 6;
+      }
+
+      .quiz-question {
+        grid-column: span 4;
+      }
+
+      .modal-backdrop {
+        align-items: center;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .hero-content {
+        grid-column: span 7;
+      }
+
+      .hero-glass-wrap {
+        grid-column: span 5;
+        margin-top: 0;
+      }
+
+      .glass-card {
+        padding: 28px;
+      }
+
+      .roles-grid:not(.is-filtered) .role-card[data-span="6"] {
+        grid-column: span 6;
+      }
+
+      .roles-grid:not(.is-filtered) .role-card[data-span="4"] {
+        grid-column: span 4;
+      }
+
+      .roles-grid.is-filtered .role-card {
+        grid-column: span 6;
+      }
+
+      .principle-card {
+        padding: 48px 44px;
+      }
+
+      .principle-main {
+        grid-column: span 8;
+      }
+
+      .principle-side {
+        grid-column: span 4;
+      }
+
+      .cta-card {
+        padding: 52px 44px;
+      }
+
+      .cta-copy {
+        grid-column: span 7;
+      }
+
+      .cta-actions {
+        grid-column: span 5;
+        align-items: flex-end;
+        text-align: right;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+      .role-card {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <div class="navbar-wrap">
+    <nav class="navbar" aria-label="Navegación principal">
+      <a href="#inicio" class="nav-brand" aria-label="Inicio SOCIDAIN">
+        <!-- EDITAR: Reemplaza este texto por el logo de SOCIDAIN descomentando la etiqueta <img> -->
+        <!-- <img src="ruta/al/logo-socidain.png" alt="Logo SOCIDAIN"> -->
+        <span>SD</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#inicio" class="nav-link is-active" data-section="inicio">Inicio</a></li>
+        <li><a href="#cargos" class="nav-link" data-section="cargos">Cargos</a></li>
+        <li><a href="#orientador" class="nav-link" data-section="orientador">¿Cuál va conmigo?</a></li>
+        <li><a href="#equipo" class="nav-link" data-section="equipo">Equipo</a></li>
+        <li><a href="#postular" class="nav-link" data-section="postular">Postular</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- ================= HERO ================= -->
+  <header id="inicio" class="hero">
+    <div class="container">
+      <div class="grid-12 hero-inner">
+        <div class="hero-content">
+          <span class="hero-eyebrow">SOCIDAIN · Univalle Cochabamba</span>
+          <h1 class="hero-title">Mesa Directiva <span class="accent">2027</span></h1>
+          <p class="hero-subtext">
+            Convocatoria voluntaria para estudiantes que cursan 2.º y 4.º semestre en 2026 (3.º y 5.º en 2027). No hace falta saberlo todo: importa las ganas de sumar.
+          </p>
+          <div class="hero-actions">
+            <a href="#cargos" class="btn-primary">
+              Ver los 7 cargos
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 5v14M5 12l7 7 7-7"/>
+              </svg>
+            </a>
+            <a href="#orientador" class="btn-ghost-hero">¿Qué cargo va conmigo?</a>
+          </div>
+        </div>
+
+        <div class="hero-glass-wrap">
+          <aside class="glass-card" aria-label="Resumen de la convocatoria">
+            <div class="glass-header">
+              <span>Resumen de convocatoria</span>
+              <span>2.º y 4.º sem.</span>
+            </div>
+            <div class="glass-metrics">
+              <div class="glass-metric">
+                <span class="glass-metric-val highlight">7 cargos</span>
+                <span class="glass-metric-label">Roles abiertos</span>
+              </div>
+              <div class="glass-metric">
+                <span class="glass-metric-val">2027</span>
+                <span class="glass-metric-label">Gestión</span>
+              </div>
+              <div class="glass-metric">
+                <span class="glass-metric-val">Voluntario</span>
+                <span class="glass-metric-label">Participación</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= CARGOS Y ROLES ================= -->
+    <section id="cargos" class="section" aria-labelledby="cargos-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Estructura 2027</span>
+          <h2 id="cargos-heading" class="section-title">Qué hace cada cargo</h2>
+          <p class="section-desc">
+            Lectura rápida por rol. Haz clic en cualquier tarjeta para ver el detalle completo de sus tareas.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filtrar cargos por área">
+          <button type="button" class="filter-btn is-active" data-filter="todos" aria-pressed="true">Todos</button>
+          <button type="button" class="filter-btn" data-filter="liderazgo" aria-pressed="false">Liderazgo</button>
+          <button type="button" class="filter-btn" data-filter="gestion" aria-pressed="false">Gestión</button>
+          <button type="button" class="filter-btn" data-filter="investigacion" aria-pressed="false">Investigación</button>
+          <button type="button" class="filter-btn" data-filter="comunicacion" aria-pressed="false">Comunicación</button>
+        </div>
+
+        <div class="roles-grid" id="rolesGrid">
+          <article class="role-card" data-role="presidente" data-area="liderazgo" data-span="6" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Ver detalles de Presidente">
+            <span class="badge-suggested">Sugerido para ti</span>
+            <div class="role-top">
+              <div class="role-label-wrap">
+                <span class="role-name-label">Presidente</span>
+                <span class="role-area-tag">Liderazgo</span>
+              </div>
+              <span class="role-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"/><path d="m16.2 7.8-2 6.4-6.4 2 2-6.4 6.4-2Z"/>
+                </svg>
+              </span>
+            </div>
+            <div>
+              <div class="role-metric">Coordinación</div>
+              <p class="role-summary">Articula actividades con docentes, externos y estudiantes; media con administrativos y respalda proyectos de la carrera.</p>
+            </div>
+            <div class="role-footer">
+              <div class="role-skill">
+                <span class="role-skill-label">Habilidad clave</span>
+                <span class="role-skill-val">Gestión y mediación</span>
+              </div>
+              <span class="role-more">Ver detalle →</span>
+            </div>
+          </article>
+
+          <article class="role-card" data-role="vicepresidente" data-area="liderazgo" data-span="6" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Ver detalles de Vicepresidente">
+            <span class="badge-suggested">Sugerido para ti</span>
+            <div class="role-top">
+              <div class="role-label-wrap">
+                <span class="role-name-label">Vicepresidente</span>
+                <span class="role-area-tag">Liderazgo</span>
+              </div>
+              <span class="role-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                </svg>
+              </span>
+            </div>
+            <div>
+              <div class="role-metric">Respaldo</div>
+              <p class="role-summary">Acompaña al presidente para cumplir metas y cubre sus tareas cuando está saturado o no disponible.</p>
+            </div>
+            <div class="role-footer">
+              <div class="role-skill">
+                <span class="role-skill-label">Habilidad clave</span>
+                <span class="role-skill-val">Trabajo en dupla</span>
+              </div>
+              <span class="role-more">Ver detalle →</span>
+            </div>
+          </article>
+
+          <article class="role-card" data-role="secretaria" data-area="gestion" data-span="4" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Ver detalles de Secretaria">
+            <span class="badge-suggested">Sugerido para ti</span>
+            <div class="role-top">
+              <div class="role-label-wrap">
+                <span class="role-name-label">Secretaria</span>
+                <span class="role-area-tag">Gestión</span>
+              </div>
+              <span class="role-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="14" height="18" x="5" y="3" rx="2"/><path d="M9 7h6M9 11h6M9 15h4"/>
+                </svg>
+              </span>
+            </div>
+            <div>
+              <span class="badge-new">Posible puesto nuevo 2027</span>
+              <div class="role-metric" style="margin-top:8px;">Orden</div>
+              <p class="role-summary">Toma notas en reuniones y mantiene organizada la información: listas, formularios y hojas de Excel.</p>
+            </div>
+            <div class="role-footer">
+              <div class="role-skill">
+                <span class="role-skill-label">Habilidad clave</span>
+                <span class="role-skill-val">Organización de datos</span>
+              </div>
+              <span class="role-more">Ver detalle →</span>
+            </div>
+          </article>
+
+          <article class="role-card" data-role="tesorero" data-area="gestion" data-span="4" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Ver detalles de Tesorero">
+            <span class="badge-suggested">Sugerido para ti</span>
+            <div class="role-top">
+              <div class="role-label-wrap">
+                <span class="role-name-label">Tesorero</span>
+                <span class="role-area-tag">Gestión</span>
+              </div>
+              <span class="role-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="14" x="2" y="5" rx="2"/><path d="M2 10h20"/>
+                </svg>
+              </span>
+            </div>
+            <div>
+              <span class="badge-new">Posible puesto nuevo 2027</span>
+              <div class="role-metric" style="margin-top:8px;">Finanzas</div>
+              <p class="role-summary">Administra los ingresos de la sociedad y controla los pagos destinados a cada actividad.</p>
+            </div>
+            <div class="role-footer">
+              <div class="role-skill">
+                <span class="role-skill-label">Habilidad clave</span>
+                <span class="role-skill-val">Cuentas claras</span>
+              </div>
+              <span class="role-more">Ver detalle →</span>
+            </div>
+          </article>
+
+          <article class="role-card" data-role="investigacion" data-area="investigacion" data-span="4" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Ver detalles de Secretario de Investigación">
+            <span class="badge-suggested">Sugerido para ti</span>
+            <div class="role-top">
+              <div class="role-label-wrap">
+                <span class="role-name-label">Secretario de Investigación</span>
+                <span class="role-area-tag">Investigación</span>
+              </div>
+              <span class="role-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/>
+                </svg>
+              </span>
+            </div>
+            <div>
+              <div class="role-metric">Ciencia</div>
+              <p class="role-summary">Se mantiene activo investigando: puede iniciar investigaciones, dirigirlas y apoyar a otros estudiantes.</p>
+            </div>
+            <div class="role-footer">
+              <div class="role-skill">
+                <span class="role-skill-label">Habilidad clave</span>
+                <span class="role-skill-val">Iniciativa técnica</span>
+              </div>
+              <span class="role-more">Ver detalle →</span>
+            </div>
+          </article>
+
+          <article class="role-card" data-role="interaccion" data-area="comunicacion" data-span="6" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Ver detalles de Secretario de Interacción">
+            <span class="badge-suggested">Sugerido para ti</span>
+            <div class="role-top">
+              <div class="role-label-wrap">
+                <span class="role-name-label">Secretario de Interacción</span>
+                <span class="role-area-tag">Comunicación</span>
+              </div>
+              <span class="role-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                </svg>
+              </span>
+            </div>
+            <div>
+              <div class="role-metric">Vocería</div>
+              <p class="role-summary">Portavoz en actividades sociales y redes; colabora en talleres y eventos guiando a speakers y estudiantes.</p>
+            </div>
+            <div class="role-footer">
+              <div class="role-skill">
+                <span class="role-skill-label">Habilidad clave</span>
+                <span class="role-skill-val">Trato con público</span>
+              </div>
+              <span class="role-more">Ver detalle →</span>
+            </div>
+          </article>
+
+          <article class="role-card" data-role="difusion" data-area="comunicacion" data-span="6" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Ver detalles de Secretario de Difusión y Publicidad">
+            <span class="badge-suggested">Sugerido para ti</span>
+            <div class="role-top">
+              <div class="role-label-wrap">
+                <span class="role-name-label">Secretario de Difusión y Publicidad</span>
+                <span class="role-area-tag">Comunicación</span>
+              </div>
+              <span class="role-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/>
+                </svg>
+              </span>
+            </div>
+            <div>
+              <div class="role-metric">Contenido</div>
+              <p class="role-summary">Difunde la sociedad por distintos canales y cubre eventos con fotografía y video.</p>
+            </div>
+            <div class="role-footer">
+              <div class="role-skill">
+                <span class="role-skill-label">Habilidad clave</span>
+                <span class="role-skill-val">Foto y edición de video</span>
+              </div>
+              <span class="role-more">Ver detalle →</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ¿QUÉ CARGO VA CONMIGO? ================= -->
+    <section id="orientador" class="section" aria-labelledby="orientador-heading">
+      <div class="container">
+        <div class="quiz-box">
+          <div class="section-header" style="margin-bottom: 0;">
+            <span class="section-label">Orientador rápido</span>
+            <h2 id="orientador-heading" class="section-title">¿Qué cargo va conmigo?</h2>
+            <p class="section-desc">
+              Responde 3 preguntas rápidas para ver qué roles encajan mejor con lo que te gusta hacer. Es solo una guía orientativa, no definitiva.
+            </p>
+          </div>
+
+          <div class="quiz-steps">
+            <div class="quiz-question" data-question="q1">
+              <span class="quiz-q-num">Pregunta 01</span>
+              <p class="quiz-q-text">En un proyecto en grupo, ¿qué sueles hacer mejor?</p>
+              <div class="quiz-options" role="group" aria-label="Opciones pregunta 1">
+                <button type="button" class="quiz-opt" data-q="q1" data-roles="presidente,vicepresidente" aria-pressed="false">Coordinar personas y destrabar pendientes</button>
+                <button type="button" class="quiz-opt" data-q="q1" data-roles="secretaria,tesorero" aria-pressed="false">Ordenar listas, archivos o números</button>
+                <button type="button" class="quiz-opt" data-q="q1" data-roles="investigacion" aria-pressed="false">Profundizar en la parte técnica e investigar</button>
+                <button type="button" class="quiz-opt" data-q="q1" data-roles="interaccion,difusion" aria-pressed="false">Comunicar ideas o armar material visual</button>
+              </div>
+            </div>
+
+            <div class="quiz-question" data-question="q2">
+              <span class="quiz-q-num">Pregunta 02</span>
+              <p class="quiz-q-text">¿Qué tipo de aporte te entusiasma más?</p>
+              <div class="quiz-options" role="group" aria-label="Opciones pregunta 2">
+                <button type="button" class="quiz-opt" data-q="q2" data-roles="presidente,vicepresidente" aria-pressed="false">Representar a la carrera y conectar con docentes</button>
+                <button type="button" class="quiz-opt" data-q="q2" data-roles="secretaria" aria-pressed="false">Llevar registros claros de reuniones y formularios</button>
+                <button type="button" class="quiz-opt" data-q="q2" data-roles="tesorero" aria-pressed="false">Administrar fondos y pagos de actividades</button>
+                <button type="button" class="quiz-opt" data-q="q2" data-roles="investigacion" aria-pressed="false">Impulsar investigaciones y apoyar a compañeros</button>
+                <button type="button" class="quiz-opt" data-q="q2" data-roles="interaccion,difusion" aria-pressed="false">Dar visibilidad a la sociedad en eventos y redes</button>
+              </div>
+            </div>
+
+            <div class="quiz-question" data-question="q3">
+              <span class="quiz-q-num">Pregunta 03</span>
+              <p class="quiz-q-text">¿Con cuál de estas herramientas o tareas te llevas mejor?</p>
+              <div class="quiz-options" role="group" aria-label="Opciones pregunta 3">
+                <button type="button" class="quiz-opt" data-q="q3" data-roles="presidente,vicepresidente" aria-pressed="false">Planificación y seguimiento de equipo</button>
+                <button type="button" class="quiz-opt" data-q="q3" data-roles="secretaria,tesorero" aria-pressed="false">Excel, formularios y control ordenado</button>
+                <button type="button" class="quiz-opt" data-q="q3" data-roles="investigacion" aria-pressed="false">Lectura, análisis y proyectos de investigación</button>
+                <button type="button" class="quiz-opt" data-q="q3" data-roles="interaccion" aria-pressed="false">Hablar en público y recibir invitados</button>
+                <button type="button" class="quiz-opt" data-q="q3" data-roles="difusion" aria-pressed="false">Cámara, fotografía y edición de video</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="quizResult" class="quiz-result" aria-live="polite">
+            <span class="quiz-result-label">Sugerencia orientativa</span>
+            <div id="quizResultRoles" class="quiz-result-roles"></div>
+            <p class="quiz-result-note">
+              Ya marcamos estos cargos arriba para que los revises con calma. Puedes postular al que prefieras, coincida o no con este resultado.
+            </p>
+            <div class="quiz-result-actions">
+              <a href="#cargos" id="jumpSuggested" class="btn-small-light">Ver cargos resaltados ↑</a>
+              <button type="button" id="resetQuiz" class="btn-small-ghost">Reiniciar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PRINCIPIO TRANSVERSAL ================= -->
+    <section id="equipo" class="section" aria-labelledby="equipo-heading">
+      <div class="container">
+        <div class="principle-card">
+          <div class="principle-main">
+            <span class="principle-kicker">Cómo trabajamos</span>
+            <h2 id="equipo-heading" class="principle-quote">
+              Trabajamos más por <strong>compañerismo</strong> que por jerarquía.
+            </h2>
+            <p class="principle-text">
+              Aunque cada cargo tiene tareas específicas, todos los miembros deben estar dispuestos a ayudar a otros cuando lo requieran y tengan la habilidad para hacerlo. Si alguien está con exámenes o saturado, el equipo respalda.
+            </p>
+          </div>
+          <div class="principle-side">
+            <span class="principle-side-num">1 equipo</span>
+            <span class="principle-side-label">Roles claros para organizarnos, apoyo mutuo para sacar todo adelante.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= AVISO DE FLEXIBILIDAD ================= -->
+    <section class="section" style="padding-top: 0;" aria-labelledby="aviso-heading">
+      <div class="container">
+        <div class="flex-card">
+          <h2 id="aviso-heading" class="flex-title">
+            <span class="flex-dot" aria-hidden="true"></span>
+            Nota sobre la estructura 2027
+          </h2>
+          <p class="flex-text">
+            Algunos cargos pueden cambiar para la gestión 2027 (por ejemplo, Secretaria y Tesorero podrían incorporarse como puestos nuevos). Cualquier ajuste se comunicará apenas haya información confirmada.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CIERRE Y LLAMADO A POSTULAR ================= -->
+    <section id="postular" class="section cta-section" aria-labelledby="postular-heading">
+      <div class="container">
+        <div class="cta-card">
+          <div class="cta-copy">
+            <span class="section-label">Postulación voluntaria</span>
+            <h2 id="postular-heading" class="cta-title">¿Te interesa sumarte?</h2>
+            <p class="cta-desc">
+              Si cursas 2.º o 4.º semestre y quieres participar en la Mesa Directiva 2027, puedes postular sin presión. No necesitas experiencia previa en directivas: aprendemos en el camino.
+            </p>
+          </div>
+          <div class="cta-actions">
+            <p class="cta-instagram-note">
+              Para postular, puedes enviar un mensaje al Instagram de la sociedad:
+            </p>
+            <!-- EDITAR: Verifica el enlace de Instagram y el usuario si cambia -->
+            <a href="https://www.instagram.com/socidain_univalle/" target="_blank" rel="noopener noreferrer" class="btn-cta-dark">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
+              </svg>
+              <span>@socidain_univalle</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>SOCIDAIN — Sociedad Científica de Ciencia de Datos e Inteligencia de Negocios</span>
+      <span>Universidad Privada del Valle · Cochabamba</span>
+    </div>
+  </footer>
+
+  <!-- ================= MODAL DE DETALLE ================= -->
+  <div class="modal-backdrop" id="roleModal" role="dialog" aria-modal="true" aria-labelledby="modalRoleName" aria-hidden="true">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <div>
+          <span class="role-name-label" id="modalRoleArea"></span>
+          <h3 id="modalRoleName" style="font-size: 22px; font-weight: 600; margin-top: 2px;"></h3>
+        </div>
+        <button type="button" class="modal-close" id="closeModal" aria-label="Cerrar detalle">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-metric" id="modalRoleMetric"></div>
+
+      <div id="modalRoleNote" class="modal-note" style="display: none;"></div>
+
+      <p class="role-skill-label" style="margin-bottom: 10px;">Encargado de:</p>
+      <ul class="modal-list" id="modalRoleTasks"></ul>
+
+      <div class="modal-meta">
+        <span class="role-skill-label">Habilidad clave</span>
+        <span class="role-skill-val" id="modalRoleSkill"></span>
+      </div>
+
+      <a href="#postular" class="btn-cta-dark" id="modalApplyBtn" style="width: 100%; justify-content: center;">
+        Cómo postular por Instagram
+      </a>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const ROLES_DATA = {
+        presidente: {
+          name: 'Presidente',
+          area: 'Liderazgo',
+          metric: 'Coordinación',
+          skill: 'Gestión, comunicación y mediación',
+          note: '',
+          tasks: [
+            'Coordina actividades con docentes, profesionales externos y propuestas de los estudiantes (o propias).',
+            'Comunica resoluciones de la carrera que afecten a los estudiantes.',
+            'Media entre estudiantes y administrativos de la universidad.',
+            'Apoya proyectos, investigaciones y actividades estudiantiles.'
+          ]
+        },
+        vicepresidente: {
+          name: 'Vicepresidente',
+          area: 'Liderazgo',
+          metric: 'Respaldo',
+          skill: 'Trabajo en dupla y seguimiento',
+          note: '',
+          tasks: [
+            'Apoya al presidente cuando está saturado o no disponible.',
+            'Colabora directamente con el presidente para alcanzar los objetivos de la gestión.'
+          ]
+        },
+        secretaria: {
+          name: 'Secretaria',
+          area: 'Gestión',
+          metric: 'Orden',
+          skill: 'Organización de listas, formularios y Excel',
+          note: 'Aviso: Este puede ser un puesto nuevo en la gestión 2027.',
+          tasks: [
+            'Toma notas en las reuniones de la mesa directiva.',
+            'Organiza la información de la sociedad: listas, formularios y hojas de Excel.'
+          ]
+        },
+        tesorero: {
+          name: 'Tesorero',
+          area: 'Gestión',
+          metric: 'Finanzas',
+          skill: 'Administración ordenada y transparencia',
+          note: 'Aviso: Este puede ser un puesto nuevo en la gestión 2027.',
+          tasks: [
+            'Administra los ingresos de la sociedad.',
+            'Gestiona y controla los pagos de las actividades.'
+          ]
+        },
+        investigacion: {
+          name: 'Secretario de Investigación',
+          area: 'Investigación',
+          metric: 'Ciencia',
+          skill: 'Iniciativa y acompañamiento en investigación',
+          note: '',
+          tasks: [
+            'Se mantiene activo en investigación.',
+            'Puede iniciar investigaciones y dirigirlas.',
+            'Apoya a estudiantes de la carrera que están investigando.'
+          ]
+        },
+        interaccion: {
+          name: 'Secretario de Interacción',
+          area: 'Comunicación',
+          metric: 'Vocería',
+          skill: 'Expresión oral y trato con público',
+          note: '',
+          tasks: [
+            'Actúa como portavoz en actividades sociales.',
+            'Colabora en talleres y eventos guiando a speakers o estudiantes.',
+            'También puede ser portavoz de la sociedad en redes sociales.'
+          ]
+        },
+        difusion: {
+          name: 'Secretario de Difusión y Publicidad',
+          area: 'Comunicación',
+          metric: 'Contenido',
+          skill: 'Fotografía y edición de video',
+          note: '',
+          tasks: [
+            'Difunde a la sociedad por distintos canales.',
+            'Toma fotografías y video durante los eventos.',
+            'Requiere conocimientos de edición de video y fotografía.'
+          ]
+        }
+      };
+
+      const navLinks = document.querySelectorAll('.nav-link');
+      const sections = ['inicio', 'cargos', 'orientador', 'equipo', 'postular']
+        .map(id => document.getElementById(id))
+        .filter(Boolean);
+
+      if ('IntersectionObserver' in window) {
+        const navObserver = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              const id = entry.target.id;
+              navLinks.forEach(link => {
+                const active = link.dataset.section === id;
+                link.classList.toggle('is-active', active);
+                if (active) {
+                  link.setAttribute('aria-current', 'true');
+                } else {
+                  link.removeAttribute('aria-current');
+                }
+              });
+            }
+          });
+        }, { rootMargin: '-35% 0px -55% 0px' });
+
+        sections.forEach(sec => navObserver.observe(sec));
+      }
+
+      const roleCards = document.querySelectorAll('.role-card');
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      if (!prefersReduced && 'IntersectionObserver' in window) {
+        const cardObserver = new IntersectionObserver((entries, obs) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+
+        roleCards.forEach(card => cardObserver.observe(card));
+      } else {
+        roleCards.forEach(card => card.classList.add('is-visible'));
+      }
+
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const rolesGrid = document.getElementById('rolesGrid');
+
+      function applyFilter(area) {
+        filterBtns.forEach(btn => {
+          const isMatch = btn.dataset.filter === area;
+          btn.classList.toggle('is-active', isMatch);
+          btn.setAttribute('aria-pressed', String(isMatch));
+        });
+
+        rolesGrid.classList.toggle('is-filtered', area !== 'todos');
+
+        roleCards.forEach(card => {
+          const show = area === 'todos' || card.dataset.area === area;
+          card.classList.toggle('is-hidden', !show);
+          if (show) {
+            card.classList.add('is-visible');
+          }
+        });
+      }
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => applyFilter(btn.dataset.filter));
+      });
+
+      const modal = document.getElementById('roleModal');
+      const closeModalBtn = document.getElementById('closeModal');
+      const modalApplyBtn = document.getElementById('modalApplyBtn');
+      const modalRoleArea = document.getElementById('modalRoleArea');
+      const modalRoleName = document.getElementById('modalRoleName');
+      const modalRoleMetric = document.getElementById('modalRoleMetric');
+      const modalRoleTasks = document.getElementById('modalRoleTasks');
+      const modalRoleSkill = document.getElementById('modalRoleSkill');
+      const modalRoleNote = document.getElementById('modalRoleNote');
+
+      let lastFocusedEl = null;
+
+      function openRoleModal(roleKey) {
+        const data = ROLES_DATA[roleKey];
+        if (!data) return;
+
+        lastFocusedEl = document.activeElement;
+        modalRoleArea.textContent = data.area;
+        modalRoleName.textContent = data.name;
+        modalRoleMetric.textContent = data.metric;
+        modalRoleSkill.textContent = data.skill;
+
+        if (data.note) {
+          modalRoleNote.textContent = data.note;
+          modalRoleNote.style.display = 'block';
+        } else {
+          modalRoleNote.style.display = 'none';
+        }
+
+        modalRoleTasks.innerHTML = '';
+        data.tasks.forEach(task => {
+          const li = document.createElement('li');
+          li.textContent = task;
+          modalRoleTasks.appendChild(li);
+        });
+
+        modal.classList.add('is-open');
+        modal.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+        closeModalBtn.focus();
+      }
+
+      function closeRoleModal() {
+        modal.classList.remove('is-open');
+        modal.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+        if (lastFocusedEl && typeof lastFocusedEl.focus === 'function') {
+          lastFocusedEl.focus();
+        }
+      }
+
+      roleCards.forEach(card => {
+        card.addEventListener('click', () => openRoleModal(card.dataset.role));
+        card.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openRoleModal(card.dataset.role);
+          }
+        });
+      });
+
+      closeModalBtn.addEventListener('click', closeRoleModal);
+      modalApplyBtn.addEventListener('click', closeRoleModal);
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) closeRoleModal();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && modal.classList.contains('is-open')) {
+          closeRoleModal();
+        }
+      });
+
+      const quizOpts = document.querySelectorAll('.quiz-opt');
+      const quizResult = document.getElementById('quizResult');
+      const quizResultRoles = document.getElementById('quizResultRoles');
+      const resetQuizBtn = document.getElementById('resetQuiz');
+      const jumpSuggestedBtn = document.getElementById('jumpSuggested');
+
+      const answers = { q1: null, q2: null, q3: null };
+
+      function updateQuizResult() {
+        roleCards.forEach(card => card.classList.remove('is-suggested'));
+
+        const answeredKeys = Object.values(answers).filter(Boolean);
+        if (answeredKeys.length === 0) {
+          quizResult.classList.remove('is-open');
+          return;
+        }
+
+        const scores = {};
+        answeredKeys.forEach(roleList => {
+          roleList.forEach(role => {
+            scores[role] = (scores[role] || 0) + 1;
+          });
+        });
+
+        const sorted = Object.entries(scores).sort((a, b) => b[1] - a[1]);
+        const maxScore = sorted[0][1];
+        const topRoles = sorted
+          .filter(([, score]) => score === maxScore)
+          .slice(0, 2)
+          .map(([role]) => role);
+
+        topRoles.forEach(roleKey => {
+          const card = document.querySelector(`.role-card[data-role="${roleKey}"]`);
+          if (card) card.classList.add('is-suggested');
+        });
+
+        const names = topRoles.map(key => `<strong>${ROLES_DATA[key].name}</strong>`);
+        const prefix = answeredKeys.length < 3
+          ? 'Por ahora te sugerimos mirar: '
+          : 'Según tus respuestas, podrías encajar en: ';
+
+        quizResultRoles.innerHTML = prefix + names.join(' o ');
+        quizResult.classList.add('is-open');
+      }
+
+      quizOpts.forEach(opt => {
+        opt.addEventListener('click', () => {
+          const q = opt.dataset.q;
+          const group = document.querySelectorAll(`.quiz-opt[data-q="${q}"]`);
+          group.forEach(btn => btn.setAttribute('aria-pressed', 'false'));
+          opt.setAttribute('aria-pressed', 'true');
+
+          answers[q] = opt.dataset.roles.split(',');
+          updateQuizResult();
+        });
+      });
+
+      resetQuizBtn.addEventListener('click', () => {
+        answers.q1 = null;
+        answers.q2 = null;
+        answers.q3 = null;
+        quizOpts.forEach(btn => btn.setAttribute('aria-pressed', 'false'));
+        updateQuizResult();
+      });
+
+      jumpSuggestedBtn.addEventListener('click', () => {
+        applyFilter('todos');
+      });
+    })();
+  </script>
+</body>
+</html>
