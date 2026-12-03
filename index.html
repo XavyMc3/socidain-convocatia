@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Convocatoria Mesa Directiva 2027 — SOCIDAIN Univalle</title>
-  <meta name="description" content="Convocatoria voluntaria para conformar la Mesa Directiva 2027 de SOCIDAIN (Univalle, Cochabamba), dirigida a estudiantes de 2.º y 4.º semestre.">
+  <title>Convocatoria Oficial Mesa Directiva 2027 — SOCIDAIN Univalle</title>
+  <meta name="description" content="Convocatoria oficial para conformar la Mesa Directiva 2027 de SOCIDAIN (Univalle, Cochabamba). Conoce los 8 cargos oficiales, dinámica de reuniones, beneficios y cómo postular.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Urbanist:wght@300;400;600&display=swap" rel="stylesheet">
@@ -19,7 +19,7 @@
       --text-on-hero: #FFFFFF;
       --text-primary: #1A1A1A;
       --text-secondary: #7A7A7A;
-      --text-secondary-accessible: #5E5E5E;
+      --text-secondary-accessible: #555555;
       --data-highlight: #F26A21;
       --chart-line: #2B2B2B;
 
@@ -60,18 +60,6 @@
       outline-offset: 3px;
     }
 
-    .sr-only {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      padding: 0;
-      margin: -1px;
-      overflow: hidden;
-      clip: rect(0, 0, 0, 0);
-      white-space: nowrap;
-      border: 0;
-    }
-
     .container {
       width: 100%;
       max-width: var(--max-width);
@@ -103,7 +91,7 @@
       display: flex;
       align-items: center;
       gap: 8px;
-      background: rgba(26, 26, 26, 0.84);
+      background: rgba(26, 26, 26, 0.86);
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
       padding: 6px 8px 6px 6px;
@@ -189,8 +177,9 @@
       content: "";
       position: absolute;
       inset: 0;
-      background-image: linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
-                        linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
       background-size: 48px 48px;
       pointer-events: none;
     }
@@ -227,11 +216,11 @@
 
     .hero-title {
       font-weight: 600;
-      font-size: clamp(48px, 8vw, 96px);
+      font-size: clamp(46px, 8vw, 92px);
       line-height: 1.0;
       letter-spacing: -0.03em;
       color: var(--text-on-hero);
-      margin-bottom: 24px;
+      margin-bottom: 22px;
     }
 
     .hero-title .accent {
@@ -241,9 +230,9 @@
     .hero-subtext {
       font-size: clamp(15px, 2vw, 18px);
       line-height: 1.5;
-      color: rgba(255, 255, 255, 0.9);
-      max-width: 540px;
-      margin-bottom: 32px;
+      color: rgba(255, 255, 255, 0.92);
+      max-width: 580px;
+      margin-bottom: 30px;
       font-weight: 400;
     }
 
@@ -314,11 +303,12 @@
       font-size: 12px;
       text-transform: uppercase;
       letter-spacing: 0.08em;
-      color: rgba(255, 255, 255, 0.8);
+      color: rgba(255, 255, 255, 0.85);
       margin-bottom: 18px;
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 8px;
     }
 
     .glass-metrics {
@@ -336,7 +326,7 @@
     }
 
     .glass-metric-val {
-      font-size: clamp(20px, 3vw, 28px);
+      font-size: clamp(19px, 2.8vw, 26px);
       font-weight: 300;
       line-height: 1.1;
       color: #FFFFFF;
@@ -349,16 +339,16 @@
 
     .glass-metric-label {
       font-size: 12px;
-      color: rgba(255, 255, 255, 0.82);
+      color: rgba(255, 255, 255, 0.84);
     }
 
     /* ================= SECCIONES GENERALES ================= */
     .section {
-      padding: 64px 0;
+      padding: 56px 0;
     }
 
     .section-header {
-      margin-bottom: 28px;
+      margin-bottom: 26px;
       display: flex;
       flex-direction: column;
       gap: 10px;
@@ -373,7 +363,7 @@
     }
 
     .section-title {
-      font-size: clamp(28px, 4.5vw, 44px);
+      font-size: clamp(28px, 4.5vw, 42px);
       font-weight: 600;
       line-height: 1.08;
       letter-spacing: -0.02em;
@@ -383,10 +373,124 @@
     .section-desc {
       font-size: 15px;
       color: var(--text-secondary-accessible);
-      max-width: 600px;
+      max-width: 660px;
+    }
+
+    /* ================= QUIÉNES PUEDEN POSTULAR ================= */
+    .eligibility-grid {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: var(--gutter);
+    }
+
+    .elig-card {
+      grid-column: span 12;
+      background: var(--card-bg);
+      border-radius: var(--radius-card);
+      padding: 26px;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .elig-card.is-secondary {
+      background: var(--card-bg-alt);
+      border-left: 4px solid var(--data-highlight);
+    }
+
+    .elig-kicker {
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-secondary-accessible);
+    }
+
+    .elig-card.is-secondary .elig-kicker {
+      color: var(--data-highlight);
+    }
+
+    .elig-metric {
+      font-size: clamp(32px, 4.5vw, 44px);
+      font-weight: 300;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+    }
+
+    .elig-text {
+      font-size: 14.5px;
+      color: var(--text-primary);
+      line-height: 1.55;
+    }
+
+    .elig-example {
+      background: rgba(26, 26, 26, 0.05);
+      border-radius: 14px;
+      padding: 12px 14px;
+      font-size: 13.5px;
+      color: var(--text-secondary-accessible);
+    }
+
+    .elig-example strong {
+      color: var(--text-primary);
+    }
+
+    /* ================= BENEFICIOS ================= */
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: var(--gutter);
+    }
+
+    .benefit-card {
+      grid-column: span 12;
+      background: var(--card-bg-alt);
+      border-radius: var(--radius-card);
+      padding: 24px;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .benefit-card:nth-child(odd) {
+      background: var(--card-bg);
+    }
+
+    .benefit-card.is-featured {
+      border-left: 4px solid var(--data-highlight);
+    }
+
+    .benefit-num {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--data-highlight);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .benefit-title {
+      font-size: 20px;
+      font-weight: 600;
+      line-height: 1.2;
+      color: var(--text-primary);
+    }
+
+    .benefit-desc {
+      font-size: 14px;
+      color: var(--text-secondary-accessible);
+      line-height: 1.5;
     }
 
     /* ================= FILTROS DE CARGOS ================= */
+    .filter-radio {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+
     .filter-bar {
       display: flex;
       flex-wrap: wrap;
@@ -395,6 +499,8 @@
     }
 
     .filter-btn {
+      display: inline-flex;
+      align-items: center;
       background: var(--card-bg);
       color: var(--text-primary);
       border: none;
@@ -404,19 +510,31 @@
       font-size: 14px;
       font-weight: 500;
       cursor: pointer;
-      transition: background-color var(--transition), color var(--transition), transform var(--transition);
+      user-select: none;
+      transition: background-color var(--transition), color var(--transition);
     }
 
     .filter-btn:hover {
       background: #DCD9D6;
     }
 
-    .filter-btn.is-active {
+    #f-todos:checked ~ .filter-bar label[for="f-todos"],
+    #f-direccion:checked ~ .filter-bar label[for="f-direccion"],
+    #f-gestion:checked ~ .filter-bar label[for="f-gestion"],
+    #f-investigacion:checked ~ .filter-bar label[for="f-investigacion"],
+    #f-vinculacion:checked ~ .filter-bar label[for="f-vinculacion"] {
       background: var(--text-primary);
       color: #FFFFFF;
     }
 
-    /* ================= TARJETAS DE CARGOS ================= */
+    #f-direccion:checked ~ .roles-grid .role-card:not([data-area="direccion"]),
+    #f-gestion:checked ~ .roles-grid .role-card:not([data-area="gestion"]),
+    #f-investigacion:checked ~ .roles-grid .role-card:not([data-area="investigacion"]),
+    #f-vinculacion:checked ~ .roles-grid .role-card:not([data-area="vinculacion"]) {
+      display: none;
+    }
+
+    /* ================= TARJETAS DE CARGOS (ESTÉTICA BENTO ORIGINAL) ================= */
     .roles-grid {
       display: grid;
       grid-template-columns: repeat(12, minmax(0, 1fr));
@@ -433,20 +551,15 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 18px;
+      gap: 20px;
       cursor: pointer;
       text-align: left;
       font-family: inherit;
       color: inherit;
       position: relative;
-      transition: transform var(--transition), box-shadow var(--transition), opacity 260ms ease, background-color var(--transition);
-      opacity: 0;
-      transform: translateY(18px);
-    }
-
-    .role-card.is-visible {
       opacity: 1;
       transform: translateY(0);
+      transition: transform var(--transition), box-shadow var(--transition), background-color var(--transition);
     }
 
     .role-card:nth-child(even) {
@@ -456,10 +569,6 @@
     .role-card:hover {
       transform: translateY(-4px);
       box-shadow: var(--shadow-hover);
-    }
-
-    .role-card.is-hidden {
-      display: none;
     }
 
     .role-card.is-suggested {
@@ -480,10 +589,11 @@
     }
 
     .role-name-label {
-      font-size: 13px;
+      font-size: 13.5px;
       font-weight: 500;
       color: var(--text-secondary-accessible);
       letter-spacing: 0.01em;
+      line-height: 1.3;
     }
 
     .role-area-tag {
@@ -503,6 +613,12 @@
       flex-shrink: 0;
     }
 
+    .role-body {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
     .role-metric {
       font-weight: 300;
       font-size: clamp(36px, 5vw, 48px);
@@ -514,13 +630,13 @@
     .role-summary {
       font-size: 14px;
       color: var(--text-primary);
-      line-height: 1.48;
+      line-height: 1.5;
     }
 
     .role-footer {
       display: flex;
       justify-content: space-between;
-      align-items: center;
+      align-items: flex-end;
       gap: 12px;
       padding-top: 14px;
       border-top: 1px solid rgba(43, 43, 43, 0.1);
@@ -551,17 +667,7 @@
       display: inline-flex;
       align-items: center;
       gap: 4px;
-    }
-
-    .badge-new {
-      display: inline-block;
-      font-size: 11px;
-      font-weight: 600;
-      color: var(--text-primary);
-      background: rgba(242, 194, 48, 0.42);
-      padding: 3px 10px;
-      border-radius: var(--radius-pill);
-      width: fit-content;
+      white-space: nowrap;
     }
 
     .badge-suggested {
@@ -582,19 +688,124 @@
       display: inline-block;
     }
 
-    /* ================= INTERACCIÓN: ¿QUÉ CARGO VA CONMIGO? ================= */
+    /* ================= DINÁMICA DE REUNIONES Y COMPAÑERISMO ================= */
+    .meetings-card {
+      background: var(--chart-line);
+      color: #FFFFFF;
+      border-radius: var(--radius-card);
+      padding: 32px 24px;
+      box-shadow: var(--shadow-soft);
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 24px;
+      align-items: start;
+    }
+
+    .meetings-main {
+      grid-column: span 12;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .meetings-kicker {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--hero-accent);
+    }
+
+    .meetings-title {
+      font-size: clamp(24px, 4vw, 36px);
+      font-weight: 300;
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+    }
+
+    .meetings-title strong {
+      font-weight: 600;
+      color: var(--hero-accent);
+    }
+
+    .meetings-text {
+      font-size: 14.5px;
+      color: rgba(255, 255, 255, 0.86);
+      max-width: 620px;
+    }
+
+    .meetings-stats {
+      grid-column: span 12;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .meeting-stat-box {
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 18px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .meeting-stat-num {
+      font-size: 32px;
+      font-weight: 300;
+      line-height: 1.05;
+      color: var(--data-highlight);
+    }
+
+    .meeting-stat-label {
+      font-size: 13.5px;
+      color: rgba(255, 255, 255, 0.88);
+      line-height: 1.4;
+    }
+
+    /* ================= ORIENTADOR ANALÍTICO ================= */
     .quiz-box {
       background: var(--card-bg-alt);
       border-radius: var(--radius-card);
-      padding: 28px 22px;
+      padding: 28px 20px;
       box-shadow: var(--shadow-soft);
+    }
+
+    .quiz-progress-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 18px;
+      margin-bottom: 18px;
+    }
+
+    .quiz-progress-track {
+      flex: 1;
+      height: 6px;
+      background: rgba(26, 26, 26, 0.1);
+      border-radius: var(--radius-pill);
+      overflow: hidden;
+    }
+
+    .quiz-progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--data-highlight);
+      border-radius: var(--radius-pill);
+      transition: width var(--transition);
+    }
+
+    .quiz-progress-text {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-secondary-accessible);
+      white-space: nowrap;
     }
 
     .quiz-steps {
       display: grid;
       grid-template-columns: repeat(12, minmax(0, 1fr));
       gap: var(--gutter);
-      margin-top: 24px;
     }
 
     .quiz-question {
@@ -604,11 +815,11 @@
       padding: 20px;
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 12px;
     }
 
     .quiz-q-num {
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 600;
       color: var(--data-highlight);
       text-transform: uppercase;
@@ -616,7 +827,7 @@
     }
 
     .quiz-q-text {
-      font-size: 16px;
+      font-size: 15.5px;
       font-weight: 600;
       line-height: 1.3;
       color: var(--text-primary);
@@ -633,13 +844,14 @@
       text-align: left;
       background: #FFFFFF;
       border: 2px solid transparent;
-      border-radius: 14px;
-      padding: 11px 14px;
+      border-radius: 13px;
+      padding: 10px 13px;
       font-family: inherit;
-      font-size: 14px;
+      font-size: 13.5px;
+      line-height: 1.38;
       color: var(--text-primary);
       cursor: pointer;
-      transition: border-color var(--transition), background-color var(--transition), transform var(--transition);
+      transition: border-color var(--transition), background-color var(--transition);
     }
 
     .quiz-opt:hover {
@@ -653,41 +865,94 @@
     }
 
     .quiz-result {
-      margin-top: 22px;
-      padding: 20px 24px;
-      border-radius: 20px;
+      margin-top: 24px;
+      padding: 24px;
+      border-radius: 22px;
       background: var(--text-primary);
       color: #FFFFFF;
       display: none;
       flex-direction: column;
-      gap: 14px;
+      gap: 18px;
     }
 
     .quiz-result.is-open {
       display: flex;
     }
 
+    .quiz-result-top {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
     .quiz-result-label {
       font-size: 12px;
       text-transform: uppercase;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.08em;
       color: var(--hero-accent);
     }
 
-    .quiz-result-roles {
-      font-size: clamp(22px, 3vw, 30px);
+    .quiz-result-main {
+      font-size: clamp(24px, 3.5vw, 34px);
       font-weight: 300;
-      line-height: 1.2;
+      line-height: 1.15;
     }
 
-    .quiz-result-roles strong {
+    .quiz-result-main strong {
       font-weight: 600;
       color: var(--data-highlight);
     }
 
-    .quiz-result-note {
+    .quiz-result-reason {
       font-size: 14px;
-      color: rgba(255, 255, 255, 0.8);
+      color: rgba(255, 255, 255, 0.86);
+      max-width: 680px;
+    }
+
+    .quiz-bars {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 12px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .quiz-bar-item {
+      grid-column: span 12;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .quiz-bar-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    .quiz-bar-pct {
+      color: var(--hero-accent);
+      font-weight: 600;
+    }
+
+    .quiz-bar-track {
+      height: 7px;
+      background: rgba(255, 255, 255, 0.14);
+      border-radius: var(--radius-pill);
+      overflow: hidden;
+    }
+
+    .quiz-bar-fill {
+      height: 100%;
+      background: var(--data-highlight);
+      border-radius: var(--radius-pill);
+      transition: width 360ms ease;
+    }
+
+    .quiz-result-note {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.72);
     }
 
     .quiz-result-actions {
@@ -702,7 +967,7 @@
       color: var(--text-primary);
       border: none;
       border-radius: var(--radius-pill);
-      padding: 9px 18px;
+      padding: 10px 18px;
       font-family: inherit;
       font-size: 13px;
       font-weight: 600;
@@ -712,162 +977,73 @@
 
     .btn-small-ghost {
       background: transparent;
-      color: rgba(255, 255, 255, 0.82);
+      color: rgba(255, 255, 255, 0.85);
       border: 1px solid rgba(255, 255, 255, 0.28);
       border-radius: var(--radius-pill);
-      padding: 8px 16px;
+      padding: 9px 16px;
       font-family: inherit;
       font-size: 13px;
       cursor: pointer;
     }
 
-    /* ================= PRINCIPIO TRANSVERSAL ================= */
-    .principle-card {
-      background: var(--chart-line);
-      color: #FFFFFF;
-      border-radius: var(--radius-card);
-      padding: 36px 24px;
-      box-shadow: var(--shadow-soft);
-      display: grid;
-      grid-template-columns: repeat(12, minmax(0, 1fr));
-      gap: 24px;
-      align-items: center;
-    }
-
-    .principle-main {
-      grid-column: span 12;
-    }
-
-    .principle-kicker {
-      font-size: 12px;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--hero-accent);
-      margin-bottom: 12px;
-      display: block;
-    }
-
-    .principle-quote {
-      font-size: clamp(24px, 4vw, 38px);
-      font-weight: 300;
-      line-height: 1.2;
-      letter-spacing: -0.02em;
-      margin-bottom: 16px;
-    }
-
-    .principle-quote strong {
-      font-weight: 600;
-      color: var(--hero-accent);
-    }
-
-    .principle-text {
-      font-size: 15px;
-      color: rgba(255, 255, 255, 0.85);
-      max-width: 640px;
-    }
-
-    .principle-side {
-      grid-column: span 12;
-      background: rgba(255, 255, 255, 0.08);
-      border-radius: 20px;
-      padding: 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .principle-side-num {
-      font-size: 40px;
-      font-weight: 300;
-      line-height: 1;
-      color: var(--data-highlight);
-    }
-
-    .principle-side-label {
-      font-size: 13px;
-      color: rgba(255, 255, 255, 0.8);
-    }
-
-    /* ================= AVISO DE FLEXIBILIDAD ================= */
-    .flex-card {
-      background: var(--card-bg);
-      border-radius: var(--radius-card);
-      padding: 24px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .flex-title {
-      font-size: 17px;
-      font-weight: 600;
-      color: var(--text-primary);
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .flex-dot {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      background: var(--data-highlight);
-      flex-shrink: 0;
-    }
-
-    .flex-text {
-      font-size: 14px;
-      color: var(--text-secondary-accessible);
-      max-width: 740px;
-    }
-
-    /* ================= CIERRE Y CTA ================= */
+    /* ================= CIERRE Y CANALES DE POSTULACIÓN ================= */
     .cta-section {
-      padding-bottom: 88px;
+      padding-bottom: 84px;
     }
 
     .cta-card {
       background: var(--card-bg-alt);
       border-radius: var(--radius-card);
-      padding: 40px 24px;
+      padding: 36px 24px;
       box-shadow: var(--shadow-soft);
-      display: grid;
-      grid-template-columns: repeat(12, minmax(0, 1fr));
-      gap: 24px;
-      align-items: center;
-    }
-
-    .cta-copy {
-      grid-column: span 12;
-    }
-
-    .cta-title {
-      font-size: clamp(28px, 4.5vw, 44px);
-      font-weight: 600;
-      line-height: 1.08;
-      letter-spacing: -0.02em;
-      margin-bottom: 12px;
-    }
-
-    .cta-desc {
-      font-size: 15px;
-      color: var(--text-secondary-accessible);
-      max-width: 520px;
-    }
-
-    .cta-actions {
-      grid-column: span 12;
       display: flex;
       flex-direction: column;
-      gap: 14px;
-      align-items: flex-start;
+      gap: 28px;
     }
 
-    .cta-instagram-note {
-      font-size: 15px;
-      font-weight: 500;
+    .cta-header {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .cta-channels {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: var(--gutter);
+    }
+
+    .channel-box {
+      grid-column: span 12;
+      background: var(--card-bg);
+      border-radius: 20px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .channel-kicker {
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--data-highlight);
+    }
+
+    .channel-title {
+      font-size: 21px;
+      font-weight: 600;
       color: var(--text-primary);
-      max-width: 360px;
+      margin-top: 4px;
+      margin-bottom: 6px;
+    }
+
+    .channel-desc {
+      font-size: 14px;
+      color: var(--text-secondary-accessible);
+      line-height: 1.5;
     }
 
     .btn-cta-dark {
@@ -877,10 +1053,11 @@
       background: var(--hero-bg);
       color: #FFFFFF;
       font-weight: 600;
-      font-size: 15px;
-      padding: 15px 26px;
+      font-size: 14.5px;
+      padding: 13px 22px;
       border-radius: var(--radius-pill);
       text-decoration: none;
+      width: fit-content;
       transition: transform var(--transition), background-color var(--transition), box-shadow var(--transition);
     }
 
@@ -888,6 +1065,19 @@
       background: var(--hero-bg-deep);
       transform: translateY(-2px);
       box-shadow: 0 12px 24px rgba(179, 38, 30, 0.25);
+    }
+
+    .channel-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #FFFFFF;
+      color: var(--text-primary);
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 10px 16px;
+      border-radius: var(--radius-pill);
+      width: fit-content;
     }
 
     /* ================= FOOTER ================= */
@@ -949,7 +1139,7 @@
       justify-content: space-between;
       align-items: flex-start;
       gap: 16px;
-      margin-bottom: 18px;
+      margin-bottom: 14px;
     }
 
     .modal-close {
@@ -971,55 +1161,47 @@
     }
 
     .modal-metric {
-      font-size: 40px;
+      font-size: 38px;
       font-weight: 300;
       line-height: 1.05;
       color: var(--text-primary);
-      margin-bottom: 16px;
+      margin-bottom: 14px;
     }
 
-    .modal-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      margin-bottom: 20px;
-    }
-
-    .modal-list li {
-      position: relative;
-      padding-left: 18px;
-      font-size: 15px;
+    .modal-concept {
+      font-size: 14.5px;
       color: var(--text-primary);
+      margin-bottom: 18px;
+      line-height: 1.55;
     }
 
-    .modal-list li::before {
-      content: "";
-      position: absolute;
-      left: 0;
-      top: 9px;
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: var(--data-highlight);
+    .modal-subtitle {
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-secondary-accessible);
+      margin-bottom: 8px;
+    }
+
+    .modal-example-box {
+      background: var(--card-bg-alt);
+      border-left: 3px solid var(--data-highlight);
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 14.5px;
+      color: var(--text-primary);
+      line-height: 1.5;
+      margin-bottom: 18px;
     }
 
     .modal-meta {
       background: var(--card-bg-alt);
       border-radius: 16px;
-      padding: 16px;
+      padding: 14px 16px;
       display: flex;
       flex-direction: column;
-      gap: 6px;
-      margin-bottom: 20px;
-    }
-
-    .modal-note {
-      font-size: 13px;
-      color: var(--text-secondary-accessible);
-      background: rgba(242, 194, 48, 0.22);
-      padding: 10px 14px;
-      border-radius: 12px;
+      gap: 4px;
       margin-bottom: 20px;
     }
 
@@ -1033,12 +1215,36 @@
         padding: 136px 0 84px;
       }
 
+      .elig-card {
+        grid-column: span 6;
+      }
+
+      .benefit-card {
+        grid-column: span 6;
+      }
+
+      .benefit-card.is-featured {
+        grid-column: span 12;
+      }
+
       .role-card {
         grid-column: span 6;
       }
 
       .quiz-question {
+        grid-column: span 6;
+      }
+
+      .quiz-question.is-wide {
+        grid-column: span 12;
+      }
+
+      .quiz-bar-item {
         grid-column: span 4;
+      }
+
+      .channel-box {
+        grid-column: span 6;
       }
 
       .modal-backdrop {
@@ -1060,42 +1266,49 @@
         padding: 28px;
       }
 
-      .roles-grid:not(.is-filtered) .role-card[data-span="6"] {
-        grid-column: span 6;
-      }
-
-      .roles-grid:not(.is-filtered) .role-card[data-span="4"] {
+      .benefit-card {
         grid-column: span 4;
       }
 
-      .roles-grid.is-filtered .role-card {
+      .benefit-card:nth-child(4),
+      .benefit-card.is-featured {
         grid-column: span 6;
       }
 
-      .principle-card {
-        padding: 48px 44px;
+      /* Distribución asimétrica tipo bento (2 + 3 + 3) cuando se ven todos */
+      #f-todos:checked ~ .roles-grid .role-card[data-span="6"] {
+        grid-column: span 6;
       }
 
-      .principle-main {
-        grid-column: span 8;
-      }
-
-      .principle-side {
+      #f-todos:checked ~ .roles-grid .role-card[data-span="4"] {
         grid-column: span 4;
       }
 
-      .cta-card {
-        padding: 52px 44px;
+      /* Al filtrar por un área específica, las tarjetas visibles se equilibran */
+      #f-direccion:checked ~ .roles-grid .role-card,
+      #f-gestion:checked ~ .roles-grid .role-card,
+      #f-investigacion:checked ~ .roles-grid .role-card {
+        grid-column: span 6;
       }
 
-      .cta-copy {
+      #f-vinculacion:checked ~ .roles-grid .role-card {
+        grid-column: span 4;
+      }
+
+      .meetings-card {
+        padding: 44px;
+      }
+
+      .meetings-main {
         grid-column: span 7;
       }
 
-      .cta-actions {
+      .meetings-stats {
         grid-column: span 5;
-        align-items: flex-end;
-        text-align: right;
+      }
+
+      .cta-card {
+        padding: 44px;
       }
     }
 
@@ -1108,10 +1321,6 @@
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
       }
-      .role-card {
-        opacity: 1;
-        transform: none;
-      }
     }
   </style>
 </head>
@@ -1122,14 +1331,16 @@
     <nav class="navbar" aria-label="Navegación principal">
       <a href="#inicio" class="nav-brand" aria-label="Inicio SOCIDAIN">
         <!-- EDITAR: Reemplaza este texto por el logo de SOCIDAIN descomentando la etiqueta <img> -->
-        <!-- <img src="ruta/al/logo-socidain.png" alt="Logo SOCIDAIN"> -->
+        <!-- <img src="logo_socidain_png.jpg" alt="Logo SOCIDAIN"> -->
         <span>SD</span>
       </a>
       <ul class="nav-links">
         <li><a href="#inicio" class="nav-link is-active" data-section="inicio">Inicio</a></li>
+        <li><a href="#quienes" class="nav-link" data-section="quienes">Requisitos</a></li>
+        <li><a href="#beneficios" class="nav-link" data-section="beneficios">Beneficios</a></li>
         <li><a href="#cargos" class="nav-link" data-section="cargos">Cargos</a></li>
-        <li><a href="#orientador" class="nav-link" data-section="orientador">¿Cuál va conmigo?</a></li>
-        <li><a href="#equipo" class="nav-link" data-section="equipo">Equipo</a></li>
+        <li><a href="#reuniones" class="nav-link" data-section="reuniones">Dinámica</a></li>
+        <li><a href="#orientador" class="nav-link" data-section="orientador">Test de rol</a></li>
         <li><a href="#postular" class="nav-link" data-section="postular">Postular</a></li>
       </ul>
     </nav>
@@ -1143,37 +1354,37 @@
           <span class="hero-eyebrow">SOCIDAIN · Univalle Cochabamba</span>
           <h1 class="hero-title">Mesa Directiva <span class="accent">2027</span></h1>
           <p class="hero-subtext">
-            Convocatoria voluntaria para estudiantes que cursan 2.º y 4.º semestre en 2026 (3.º y 5.º en 2027). No hace falta saberlo todo: importa las ganas de sumar.
+            Convocatoria oficial para conformar la directiva de la Sociedad Científica de Ciencia de Datos e Inteligencia de Negocios. Participación voluntaria, con roles claros y compromiso real.
           </p>
           <div class="hero-actions">
             <a href="#cargos" class="btn-primary">
-              Ver los 7 cargos
+              Explorar los 8 cargos
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M12 5v14M5 12l7 7 7-7"/>
               </svg>
             </a>
-            <a href="#orientador" class="btn-ghost-hero">¿Qué cargo va conmigo?</a>
+            <a href="#orientador" class="btn-ghost-hero">Test analítico de rol</a>
           </div>
         </div>
 
         <div class="hero-glass-wrap">
           <aside class="glass-card" aria-label="Resumen de la convocatoria">
             <div class="glass-header">
-              <span>Resumen de convocatoria</span>
-              <span>2.º y 4.º sem.</span>
+              <span>Datos clave</span>
+              <span>Gestión 2027</span>
             </div>
             <div class="glass-metrics">
               <div class="glass-metric">
-                <span class="glass-metric-val highlight">7 cargos</span>
-                <span class="glass-metric-label">Roles abiertos</span>
+                <span class="glass-metric-val highlight">8 puestos</span>
+                <span class="glass-metric-label">Cargos oficiales</span>
               </div>
               <div class="glass-metric">
-                <span class="glass-metric-val">2027</span>
-                <span class="glass-metric-label">Gestión</span>
+                <span class="glass-metric-val">1–5 / mes</span>
+                <span class="glass-metric-label">Reuniones</span>
               </div>
               <div class="glass-metric">
-                <span class="glass-metric-val">Voluntario</span>
-                <span class="glass-metric-label">Participación</span>
+                <span class="glass-metric-val">2.º, 4.º y 6.º</span>
+                <span class="glass-metric-label">Semestres</span>
               </div>
             </div>
           </aside>
@@ -1183,32 +1394,125 @@
   </header>
 
   <main>
-    <!-- ================= CARGOS Y ROLES ================= -->
-    <section id="cargos" class="section" aria-labelledby="cargos-heading">
+    <!-- ================= QUIÉNES PUEDEN POSTULAR ================= -->
+    <section id="quienes" class="section" aria-labelledby="quienes-heading">
       <div class="container">
         <div class="section-header">
-          <span class="section-label">Estructura 2027</span>
-          <h2 id="cargos-heading" class="section-title">Qué hace cada cargo</h2>
+          <span class="section-label">Antes de postular</span>
+          <h2 id="quienes-heading" class="section-title">¿Quiénes pueden postular?</h2>
           <p class="section-desc">
-            Lectura rápida por rol. Haz clic en cualquier tarjeta para ver el detalle completo de sus tareas.
+            Buscamos estudiantes con disponibilidad real durante la gestión 2027. No hace falta experiencia previa en directivas, pero sí seriedad con el compromiso que se asume.
           </p>
         </div>
 
+        <div class="eligibility-grid">
+          <div class="elig-card">
+            <span class="elig-kicker">Perfil preferente</span>
+            <div class="elig-metric">2.º y 4.º semestre</div>
+            <p class="elig-text">
+              Es preferible que postulen estudiantes que actualmente cursan 2.º o 4.º semestre (en 2027 estarán en 3.º y 5.º), ya que cuentan con mayor margen para organizarse durante el año de gestión y dar continuidad a la sociedad. Tanto en 4.º como en 6.º semestre deben tener en cuenta no faltar frecuentemente a las reuniones y actividades de su área.
+            </p>
+          </div>
+
+          <div class="elig-card is-secondary">
+            <span class="elig-kicker">También abierto con compromiso expreso</span>
+            <div class="elig-metric">6.º semestre</div>
+            <p class="elig-text">
+              Estudiantes de 6.º semestre también pueden postular, tomando en cuenta que en 2027 cursarán <strong>pasantías y tesis u otra modalidad de titulación</strong>. Tanto en 4.º como en 6.º semestre deben tener en cuenta no faltar frecuentemente y mantenerse activos en las reuniones y actividades aun con esas cargas.
+            </p>
+            <div class="elig-example">
+              <strong>Ejemplo:</strong> Si postulas a Interacción Social y hay una reunión para organizar una actividad de convivencia, es importante no faltar frecuentemente usando pasantías o tesis como excusa.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= POR QUÉ SER PARTE ================= -->
+    <section id="beneficios" class="section" style="padding-top: 12px;" aria-labelledby="beneficios-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Valor de participar</span>
+          <h2 id="beneficios-heading" class="section-title">Qué te aporta estar en SOCIDAIN</h2>
+        </div>
+
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <span class="benefit-num">01 · Intercambios</span>
+            <h3 class="benefit-title">Suma puntos considerables</h3>
+            <p class="benefit-desc">
+              Formar parte activa de la sociedad científica suma un puntaje importante al momento de postular a programas de intercambio estudiantil.
+            </p>
+          </div>
+
+          <div class="benefit-card">
+            <span class="benefit-num">02 · Organización</span>
+            <h3 class="benefit-title">Experiencia real en equipo</h3>
+            <p class="benefit-desc">
+              Aprenderás a desenvolverte dentro de una estructura organizacional, coordinar entregables y trabajar en equipo con objetivos concretos.
+            </p>
+          </div>
+
+          <div class="benefit-card">
+            <span class="benefit-num">03 · Proyección</span>
+            <h3 class="benefit-title">Networking e investigación</h3>
+            <p class="benefit-desc">
+              Te conecta con docentes, profesionales externos y otros estudiantes, abriendo puertas para desarrollar proyectos de investigación.
+            </p>
+          </div>
+
+          <div class="benefit-card">
+            <span class="benefit-num">04 · Compromiso</span>
+            <h3 class="benefit-title">Responsabilidad compartida</h3>
+            <p class="benefit-desc">
+              Asumir un cargo es una responsabilidad contigo mismo y con tus compañeros de carrera: tu gestión impacta directamente en la comunidad.
+            </p>
+          </div>
+
+          <div class="benefit-card is-featured">
+            <span class="benefit-num">05 · Certificación oficial</span>
+            <h3 class="benefit-title">Certificado avalado por la universidad</h3>
+            <p class="benefit-desc">
+              Al cumplir tu gestión en la mesa directiva recibirás un certificado oficial avalado por la Universidad, el Director de Carrera y el Rector, respaldando tu trayectoria académica y liderazgo.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CARGOS OFICIALES (ESTÉTICA BENTO 2 + 3 + 3) ================= -->
+    <section id="cargos" class="section" aria-labelledby="cargos-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Estructura oficial 2027</span>
+          <h2 id="cargos-heading" class="section-title">Los 8 puestos de la mesa directiva</h2>
+          <p class="section-desc">
+            Lectura rápida por rol. Haz clic en cualquier tarjeta para ver el detalle completo y un ejemplo concreto.
+          </p>
+        </div>
+
+        <input type="radio" name="area-filter" id="f-todos" class="filter-radio" checked>
+        <input type="radio" name="area-filter" id="f-direccion" class="filter-radio">
+        <input type="radio" name="area-filter" id="f-gestion" class="filter-radio">
+        <input type="radio" name="area-filter" id="f-investigacion" class="filter-radio">
+        <input type="radio" name="area-filter" id="f-vinculacion" class="filter-radio">
+
         <div class="filter-bar" role="group" aria-label="Filtrar cargos por área">
-          <button type="button" class="filter-btn is-active" data-filter="todos" aria-pressed="true">Todos</button>
-          <button type="button" class="filter-btn" data-filter="liderazgo" aria-pressed="false">Liderazgo</button>
-          <button type="button" class="filter-btn" data-filter="gestion" aria-pressed="false">Gestión</button>
-          <button type="button" class="filter-btn" data-filter="investigacion" aria-pressed="false">Investigación</button>
-          <button type="button" class="filter-btn" data-filter="comunicacion" aria-pressed="false">Comunicación</button>
+          <label for="f-todos" class="filter-btn">Todos (8)</label>
+          <label for="f-direccion" class="filter-btn">Dirección</label>
+          <label for="f-gestion" class="filter-btn">Gestión y Apoyo</label>
+          <label for="f-investigacion" class="filter-btn">Investigación</label>
+          <label for="f-vinculacion" class="filter-btn">Vinculación y Comunidad</label>
         </div>
 
         <div class="roles-grid" id="rolesGrid">
-          <article class="role-card" data-role="presidente" data-area="liderazgo" data-span="6" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Ver detalles de Presidente">
+          <!-- Fila 1 (6 + 6): Presidente & Vicepresidente -->
+          <article class="role-card" data-role="presidente" data-area="direccion" data-span="6" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Ver detalles de Presidente">
             <span class="badge-suggested">Sugerido para ti</span>
             <div class="role-top">
               <div class="role-label-wrap">
                 <span class="role-name-label">Presidente</span>
-                <span class="role-area-tag">Liderazgo</span>
+                <span class="role-area-tag">Dirección</span>
               </div>
               <span class="role-icon" aria-hidden="true">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -1216,25 +1520,25 @@
                 </svg>
               </span>
             </div>
-            <div>
+            <div class="role-body">
               <div class="role-metric">Coordinación</div>
-              <p class="role-summary">Articula actividades con docentes, externos y estudiantes; media con administrativos y respalda proyectos de la carrera.</p>
+              <p class="role-summary">Representa a SOCIDAIN, conduce el plan de gestión y articula entre estudiantes, docentes, externos y administrativos.</p>
             </div>
             <div class="role-footer">
               <div class="role-skill">
                 <span class="role-skill-label">Habilidad clave</span>
-                <span class="role-skill-val">Gestión y mediación</span>
+                <span class="role-skill-val">Liderazgo y mediación</span>
               </div>
               <span class="role-more">Ver detalle →</span>
             </div>
           </article>
 
-          <article class="role-card" data-role="vicepresidente" data-area="liderazgo" data-span="6" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Ver detalles de Vicepresidente">
+          <article class="role-card" data-role="vicepresidente" data-area="direccion" data-span="6" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Ver detalles de Vicepresidente">
             <span class="badge-suggested">Sugerido para ti</span>
             <div class="role-top">
               <div class="role-label-wrap">
                 <span class="role-name-label">Vicepresidente</span>
-                <span class="role-area-tag">Liderazgo</span>
+                <span class="role-area-tag">Dirección</span>
               </div>
               <span class="role-icon" aria-hidden="true">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -1242,9 +1546,9 @@
                 </svg>
               </span>
             </div>
-            <div>
+            <div class="role-body">
               <div class="role-metric">Respaldo</div>
-              <p class="role-summary">Acompaña al presidente para cumplir metas y cubre sus tareas cuando está saturado o no disponible.</p>
+              <p class="role-summary">Acompaña al presidente para cumplir metas, coordina internamente las secretarías y lo cubre cuando no está disponible.</p>
             </div>
             <div class="role-footer">
               <div class="role-skill">
@@ -1255,12 +1559,13 @@
             </div>
           </article>
 
-          <article class="role-card" data-role="secretaria" data-area="gestion" data-span="4" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Ver detalles de Secretaria">
+          <!-- Fila 2 (4 + 4 + 4): Directiva, Investigación, Interacción Social y RSU -->
+          <article class="role-card" data-role="directiva" data-area="gestion" data-span="4" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Ver detalles de Secretario(a) de Directiva">
             <span class="badge-suggested">Sugerido para ti</span>
             <div class="role-top">
               <div class="role-label-wrap">
-                <span class="role-name-label">Secretaria</span>
-                <span class="role-area-tag">Gestión</span>
+                <span class="role-name-label">Secretario(a) de Directiva</span>
+                <span class="role-area-tag">Gestión y Apoyo</span>
               </div>
               <span class="role-icon" aria-hidden="true">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -1268,10 +1573,9 @@
                 </svg>
               </span>
             </div>
-            <div>
-              <span class="badge-new">Posible puesto nuevo 2027</span>
-              <div class="role-metric" style="margin-top:8px;">Orden</div>
-              <p class="role-summary">Toma notas en reuniones y mantiene organizada la información: listas, formularios y hojas de Excel.</p>
+            <div class="role-body">
+              <div class="role-metric">Orden</div>
+              <p class="role-summary">Lleva el control documental de la sociedad: actas de reunión, listas de asistencia, formularios y archivos oficiales.</p>
             </div>
             <div class="role-footer">
               <div class="role-skill">
@@ -1282,38 +1586,11 @@
             </div>
           </article>
 
-          <article class="role-card" data-role="tesorero" data-area="gestion" data-span="4" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Ver detalles de Tesorero">
+          <article class="role-card" data-role="investigacion" data-area="investigacion" data-span="4" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Ver detalles de Secretario(a) de Investigación">
             <span class="badge-suggested">Sugerido para ti</span>
             <div class="role-top">
               <div class="role-label-wrap">
-                <span class="role-name-label">Tesorero</span>
-                <span class="role-area-tag">Gestión</span>
-              </div>
-              <span class="role-icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <rect width="20" height="14" x="2" y="5" rx="2"/><path d="M2 10h20"/>
-                </svg>
-              </span>
-            </div>
-            <div>
-              <span class="badge-new">Posible puesto nuevo 2027</span>
-              <div class="role-metric" style="margin-top:8px;">Finanzas</div>
-              <p class="role-summary">Administra los ingresos de la sociedad y controla los pagos destinados a cada actividad.</p>
-            </div>
-            <div class="role-footer">
-              <div class="role-skill">
-                <span class="role-skill-label">Habilidad clave</span>
-                <span class="role-skill-val">Cuentas claras</span>
-              </div>
-              <span class="role-more">Ver detalle →</span>
-            </div>
-          </article>
-
-          <article class="role-card" data-role="investigacion" data-area="investigacion" data-span="4" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Ver detalles de Secretario de Investigación">
-            <span class="badge-suggested">Sugerido para ti</span>
-            <div class="role-top">
-              <div class="role-label-wrap">
-                <span class="role-name-label">Secretario de Investigación</span>
+                <span class="role-name-label">Secretario(a) de Investigación</span>
                 <span class="role-area-tag">Investigación</span>
               </div>
               <span class="role-icon" aria-hidden="true">
@@ -1322,9 +1599,9 @@
                 </svg>
               </span>
             </div>
-            <div>
+            <div class="role-body">
               <div class="role-metric">Ciencia</div>
-              <p class="role-summary">Se mantiene activo investigando: puede iniciar investigaciones, dirigirlas y apoyar a otros estudiantes.</p>
+              <p class="role-summary">Impulsa la producción académica: inicia o coordina investigaciones y apoya a estudiantes en proyectos científicos.</p>
             </div>
             <div class="role-footer">
               <div class="role-skill">
@@ -1335,12 +1612,39 @@
             </div>
           </article>
 
-          <article class="role-card" data-role="interaccion" data-area="comunicacion" data-span="6" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Ver detalles de Secretario de Interacción">
+          <article class="role-card" data-role="rsu" data-area="vinculacion" data-span="4" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Ver detalles de Secretario(a) de Interacción Social y Responsabilidad Social Universitaria (RSU)">
             <span class="badge-suggested">Sugerido para ti</span>
             <div class="role-top">
               <div class="role-label-wrap">
-                <span class="role-name-label">Secretario de Interacción</span>
-                <span class="role-area-tag">Comunicación</span>
+                <span class="role-name-label">Secretario(a) de Interacción Social y Responsabilidad Social Universitaria (RSU)</span>
+                <span class="role-area-tag">Vinculación y Comunidad</span>
+              </div>
+              <span class="role-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+                </svg>
+              </span>
+            </div>
+            <div class="role-body">
+              <div class="role-metric">Impacto</div>
+              <p class="role-summary">Diseña y ejecuta actividades de Responsabilidad Social Universitaria, voluntariado y espacios de convivencia.</p>
+            </div>
+            <div class="role-footer">
+              <div class="role-skill">
+                <span class="role-skill-label">Habilidad clave</span>
+                <span class="role-skill-val">Empatía y logística</span>
+              </div>
+              <span class="role-more">Ver detalle →</span>
+            </div>
+          </article>
+
+          <!-- Fila 3 (4 + 4 + 4): Relaciones, Deportes y Cultura, Vocales -->
+          <article class="role-card" data-role="relaciones" data-area="vinculacion" data-span="4" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Ver detalles de Secretario(a) de Relaciones">
+            <span class="badge-suggested">Sugerido para ti</span>
+            <div class="role-top">
+              <div class="role-label-wrap">
+                <span class="role-name-label">Secretario(a) de Relaciones</span>
+                <span class="role-area-tag">Vinculación y Comunidad</span>
               </div>
               <span class="role-icon" aria-hidden="true">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -1348,40 +1652,66 @@
                 </svg>
               </span>
             </div>
-            <div>
-              <div class="role-metric">Vocería</div>
-              <p class="role-summary">Portavoz en actividades sociales y redes; colabora en talleres y eventos guiando a speakers y estudiantes.</p>
+            <div class="role-body">
+              <div class="role-metric">Alianzas</div>
+              <p class="role-summary">Gestiona el contacto con speakers, empresas, otras sociedades científicas, difusión y atención a invitados.</p>
             </div>
             <div class="role-footer">
               <div class="role-skill">
                 <span class="role-skill-label">Habilidad clave</span>
-                <span class="role-skill-val">Trato con público</span>
+                <span class="role-skill-val">Comunicación y redes</span>
               </div>
               <span class="role-more">Ver detalle →</span>
             </div>
           </article>
 
-          <article class="role-card" data-role="difusion" data-area="comunicacion" data-span="6" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Ver detalles de Secretario de Difusión y Publicidad">
+          <article class="role-card" data-role="deportes" data-area="vinculacion" data-span="4" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Ver detalles de Secretario(a) de Deportes y Cultura">
             <span class="badge-suggested">Sugerido para ti</span>
             <div class="role-top">
               <div class="role-label-wrap">
-                <span class="role-name-label">Secretario de Difusión y Publicidad</span>
-                <span class="role-area-tag">Comunicación</span>
+                <span class="role-name-label">Secretario(a) de Deportes y Cultura</span>
+                <span class="role-area-tag">Vinculación y Comunidad</span>
               </div>
               <span class="role-icon" aria-hidden="true">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/>
+                  <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>
                 </svg>
               </span>
             </div>
-            <div>
-              <div class="role-metric">Contenido</div>
-              <p class="role-summary">Difunde la sociedad por distintos canales y cubre eventos con fotografía y video.</p>
+            <div class="role-body">
+              <div class="role-metric">Cultura</div>
+              <p class="role-summary">Promueve el equilibrio fuera de clases organizando torneos deportivos, salidas recreativas y actividades culturales.</p>
             </div>
             <div class="role-footer">
               <div class="role-skill">
                 <span class="role-skill-label">Habilidad clave</span>
-                <span class="role-skill-val">Foto y edición de video</span>
+                <span class="role-skill-val">Convocatoria y energía</span>
+              </div>
+              <span class="role-more">Ver detalle →</span>
+            </div>
+          </article>
+
+          <article class="role-card" data-role="vocales" data-area="gestion" data-span="4" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Ver detalles de Vocales">
+            <span class="badge-suggested">Sugerido para ti</span>
+            <div class="role-top">
+              <div class="role-label-wrap">
+                <span class="role-name-label">Vocales</span>
+                <span class="role-area-tag">Gestión y Apoyo</span>
+              </div>
+              <span class="role-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
+                </svg>
+              </span>
+            </div>
+            <div class="role-body">
+              <div class="role-metric">Soporte</div>
+              <p class="role-summary">Refuerzo operativo transversal: apoyan a cualquier secretaría en eventos y representan la voz de su semestre.</p>
+            </div>
+            <div class="role-footer">
+              <div class="role-skill">
+                <span class="role-skill-label">Habilidad clave</span>
+                <span class="role-skill-val">Versatilidad y apoyo</span>
               </div>
               <span class="role-more">Ver detalle →</span>
             </div>
@@ -1390,128 +1720,178 @@
       </div>
     </section>
 
-    <!-- ================= ¿QUÉ CARGO VA CONMIGO? ================= -->
+    <!-- ================= DINÁMICA DE REUNIONES Y COMPAÑERISMO ================= -->
+    <section id="reuniones" class="section" aria-labelledby="reuniones-heading">
+      <div class="container">
+        <div class="meetings-card">
+          <div class="meetings-main">
+            <span class="meetings-kicker">Cómo funciona la dinámica</span>
+            <h2 id="reuniones-heading" class="meetings-title">
+              Reuniones puntuales y trabajo por <strong>compañerismo</strong>, no por burocracia.
+            </h2>
+            <p class="meetings-text">
+              En la sociedad solemos tener entre <strong>1 y 5 reuniones al mes</strong>, combinando formato presencial y virtual para adaptarnos a horarios de clases. No todas las reuniones requieren a toda la directiva: optimizamos el tiempo según el tema.
+            </p>
+            <p class="meetings-text">
+              Además, aunque cada cargo tiene tareas definidas, trabajamos apoyándonos entre todos cuando alguien tiene carga alta o necesita una mano con alguna habilidad específica.
+            </p>
+          </div>
+
+          <div class="meetings-stats">
+            <div class="meeting-stat-box">
+              <span class="meeting-stat-num">1 – 5 / mes</span>
+              <span class="meeting-stat-label">Frecuencia habitual entre reuniones presenciales y virtuales.</span>
+            </div>
+            <div class="meeting-stat-box">
+              <span class="meeting-stat-num">Por área</span>
+              <span class="meeting-stat-label">En algunas solo asiste el Presidente; en otras, el encargado del área + Presidente (ej. Deportes y Cultura para un torneo). Otros directores pueden sumarse, pero no es obligatorio.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ORIENTADOR ANALÍTICO ================= -->
     <section id="orientador" class="section" aria-labelledby="orientador-heading">
       <div class="container">
         <div class="quiz-box">
           <div class="section-header" style="margin-bottom: 0;">
-            <span class="section-label">Orientador rápido</span>
-            <h2 id="orientador-heading" class="section-title">¿Qué cargo va conmigo?</h2>
+            <span class="section-label">Test analítico de perfil</span>
+            <h2 id="orientador-heading" class="section-title">¿Qué cargo encaja mejor contigo?</h2>
             <p class="section-desc">
-              Responde 3 preguntas rápidas para ver qué roles encajan mejor con lo que te gusta hacer. Es solo una guía orientativa, no definitiva.
+              Responde estas 5 preguntas situacionales. El sistema pondera tus fortalezas en distintas dimensiones para sugerirte tu rol principal y tu mejor alternativa. Es una guía orientativa, no definitiva.
             </p>
           </div>
 
+          <div class="quiz-progress-wrap" aria-label="Progreso del test">
+            <div class="quiz-progress-track">
+              <div class="quiz-progress-fill" id="quizProgressFill"></div>
+            </div>
+            <span class="quiz-progress-text" id="quizProgressText">0 de 5 respondidas</span>
+          </div>
+
           <div class="quiz-steps">
-            <div class="quiz-question" data-question="q1">
-              <span class="quiz-q-num">Pregunta 01</span>
-              <p class="quiz-q-text">En un proyecto en grupo, ¿qué sueles hacer mejor?</p>
-              <div class="quiz-options" role="group" aria-label="Opciones pregunta 1">
-                <button type="button" class="quiz-opt" data-q="q1" data-roles="presidente,vicepresidente" aria-pressed="false">Coordinar personas y destrabar pendientes</button>
-                <button type="button" class="quiz-opt" data-q="q1" data-roles="secretaria,tesorero" aria-pressed="false">Ordenar listas, archivos o números</button>
-                <button type="button" class="quiz-opt" data-q="q1" data-roles="investigacion" aria-pressed="false">Profundizar en la parte técnica e investigar</button>
-                <button type="button" class="quiz-opt" data-q="q1" data-roles="interaccion,difusion" aria-pressed="false">Comunicar ideas o armar material visual</button>
+            <div class="quiz-question">
+              <span class="quiz-q-num">01 · Enfoque en equipo</span>
+              <p class="quiz-q-text">Cuando organizas un proyecto con compañeros, ¿qué rol asumes naturalmente?</p>
+              <div class="quiz-options" role="group" aria-label="Pregunta 1">
+                <button type="button" class="quiz-opt" data-q="q1" data-weights="presidente:3,vicepresidente:2" aria-pressed="false">Defino la hoja de ruta, reparto tareas y destrabo problemas</button>
+                <button type="button" class="quiz-opt" data-q="q1" data-weights="directiva:3,vicepresidente:1" aria-pressed="false">Anoto acuerdos, ordeno fechas y mantengo los archivos al día</button>
+                <button type="button" class="quiz-opt" data-q="q1" data-weights="investigacion:3" aria-pressed="false">Busco referencias, analizo datos y cuido la calidad técnica</button>
+                <button type="button" class="quiz-opt" data-q="q1" data-weights="vocales:3,vicepresidente:1" aria-pressed="false">Me adapto y cubro el frente que más ayuda necesite ese día</button>
               </div>
             </div>
 
-            <div class="quiz-question" data-question="q2">
-              <span class="quiz-q-num">Pregunta 02</span>
-              <p class="quiz-q-text">¿Qué tipo de aporte te entusiasma más?</p>
-              <div class="quiz-options" role="group" aria-label="Opciones pregunta 2">
-                <button type="button" class="quiz-opt" data-q="q2" data-roles="presidente,vicepresidente" aria-pressed="false">Representar a la carrera y conectar con docentes</button>
-                <button type="button" class="quiz-opt" data-q="q2" data-roles="secretaria" aria-pressed="false">Llevar registros claros de reuniones y formularios</button>
-                <button type="button" class="quiz-opt" data-q="q2" data-roles="tesorero" aria-pressed="false">Administrar fondos y pagos de actividades</button>
-                <button type="button" class="quiz-opt" data-q="q2" data-roles="investigacion" aria-pressed="false">Impulsar investigaciones y apoyar a compañeros</button>
-                <button type="button" class="quiz-opt" data-q="q2" data-roles="interaccion,difusion" aria-pressed="false">Dar visibilidad a la sociedad en eventos y redes</button>
+            <div class="quiz-question">
+              <span class="quiz-q-num">02 · Tipo de impacto</span>
+              <p class="quiz-q-text">¿Qué tipo de actividad te gustaría liderar en la carrera durante 2027?</p>
+              <div class="quiz-options" role="group" aria-label="Pregunta 2">
+                <button type="button" class="quiz-opt" data-q="q2" data-weights="rsu:3,deportes:1" aria-pressed="false">Voluntariados, campañas solidarias o convivencias estudiantiles</button>
+                <button type="button" class="quiz-opt" data-q="q2" data-weights="deportes:3,rsu:1" aria-pressed="false">Campeonatos deportivos, salidas o encuentros culturales</button>
+                <button type="button" class="quiz-opt" data-q="q2" data-weights="relaciones:3,presidente:1" aria-pressed="false">Charlas con profesionales, alianzas externas y redes de contacto</button>
+                <button type="button" class="quiz-opt" data-q="q2" data-weights="investigacion:3" aria-pressed="false">Semilleros de investigación, papers o proyectos de ciencia de datos</button>
               </div>
             </div>
 
-            <div class="quiz-question" data-question="q3">
-              <span class="quiz-q-num">Pregunta 03</span>
-              <p class="quiz-q-text">¿Con cuál de estas herramientas o tareas te llevas mejor?</p>
-              <div class="quiz-options" role="group" aria-label="Opciones pregunta 3">
-                <button type="button" class="quiz-opt" data-q="q3" data-roles="presidente,vicepresidente" aria-pressed="false">Planificación y seguimiento de equipo</button>
-                <button type="button" class="quiz-opt" data-q="q3" data-roles="secretaria,tesorero" aria-pressed="false">Excel, formularios y control ordenado</button>
-                <button type="button" class="quiz-opt" data-q="q3" data-roles="investigacion" aria-pressed="false">Lectura, análisis y proyectos de investigación</button>
-                <button type="button" class="quiz-opt" data-q="q3" data-roles="interaccion" aria-pressed="false">Hablar en público y recibir invitados</button>
-                <button type="button" class="quiz-opt" data-q="q3" data-roles="difusion" aria-pressed="false">Cámara, fotografía y edición de video</button>
+            <div class="quiz-question">
+              <span class="quiz-q-num">03 · Fortaleza práctica</span>
+              <p class="quiz-q-text">¿Cuál de estas tareas se te da con mayor facilidad?</p>
+              <div class="quiz-options" role="group" aria-label="Pregunta 3">
+                <button type="button" class="quiz-opt" data-q="q3" data-weights="presidente:2,relaciones:3" aria-pressed="false">Escribir correos formales, negociar y hablar con docentes o invitados</button>
+                <button type="button" class="quiz-opt" data-q="q3" data-weights="directiva:3,vocales:1" aria-pressed="false">Armar formularios, planillas de Excel y actas bien estructuradas</button>
+                <button type="button" class="quiz-opt" data-q="q3" data-weights="vicepresidente:3,presidente:2" aria-pressed="false">Hacer seguimiento a plazos y respaldar la coordinación general</button>
+                <button type="button" class="quiz-opt" data-q="q3" data-weights="rsu:2,deportes:2,vocales:2" aria-pressed="false">Mover gente, armar logística en el campus y resolver imprevistos</button>
+              </div>
+            </div>
+
+            <div class="quiz-question">
+              <span class="quiz-q-num">04 · Visibilidad y estilo</span>
+              <p class="quiz-q-text">¿Dónde te sientes más cómodo aportando?</p>
+              <div class="quiz-options" role="group" aria-label="Pregunta 4">
+                <button type="button" class="quiz-opt" data-q="q4" data-weights="presidente:3,relaciones:2" aria-pressed="false">Al frente, representando a la carrera y dando la cara en reuniones</button>
+                <button type="button" class="quiz-opt" data-q="q4" data-weights="vicepresidente:3,directiva:2" aria-pressed="false">En la columna vertebral operativa, asegurando que todo funcione</button>
+                <button type="button" class="quiz-opt" data-q="q4" data-weights="rsu:3,deportes:2" aria-pressed="false">En terreno, creando ambiente y conectando con otros estudiantes</button>
+                <button type="button" class="quiz-opt" data-q="q4" data-weights="investigacion:2,vocales:2" aria-pressed="false">En proyectos puntuales donde pueda aprender y sumar sin exceso de exposición</button>
+              </div>
+            </div>
+
+            <div class="quiz-question is-wide">
+              <span class="quiz-q-num">05 · Nivel de responsabilidad deseada</span>
+              <p class="quiz-q-text">Pensando en tus materias y tiempo en 2027, ¿qué nivel de conducción buscas asumir?</p>
+              <div class="quiz-options" role="group" aria-label="Pregunta 5">
+                <button type="button" class="quiz-opt" data-q="q5" data-weights="presidente:3,vicepresidente:2" aria-pressed="false">Conducción general de la sociedad y coordinación con todas las áreas</button>
+                <button type="button" class="quiz-opt" data-q="q5" data-weights="investigacion:2,rsu:2,relaciones:2,deportes:2,directiva:2" aria-pressed="false">Dirigir un área específica con reuniones y actividades enfocadas en ese frente</button>
+                <button type="button" class="quiz-opt" data-q="q5" data-weights="vocales:4,vicepresidente:1" aria-pressed="false">Empezar desde un rol transversal de apoyo para conocer la directiva por dentro</button>
               </div>
             </div>
           </div>
 
           <div id="quizResult" class="quiz-result" aria-live="polite">
-            <span class="quiz-result-label">Sugerencia orientativa</span>
-            <div id="quizResultRoles" class="quiz-result-roles"></div>
+            <div class="quiz-result-top">
+              <span class="quiz-result-label" id="quizResultStatus">Análisis de afinidad</span>
+              <div id="quizResultMain" class="quiz-result-main"></div>
+              <p id="quizResultReason" class="quiz-result-reason"></p>
+            </div>
+
+            <div class="quiz-bars" id="quizBars"></div>
+
             <p class="quiz-result-note">
-              Ya marcamos estos cargos arriba para que los revises con calma. Puedes postular al que prefieras, coincida o no con este resultado.
+              Resaltamos tus roles más afines en la sección de cargos. Recuerda que esta recomendación es solo orientativa: puedes postular al cargo que más te motive.
             </p>
             <div class="quiz-result-actions">
               <a href="#cargos" id="jumpSuggested" class="btn-small-light">Ver cargos resaltados ↑</a>
-              <button type="button" id="resetQuiz" class="btn-small-ghost">Reiniciar</button>
+              <button type="button" id="resetQuiz" class="btn-small-ghost">Reiniciar test</button>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ================= PRINCIPIO TRANSVERSAL ================= -->
-    <section id="equipo" class="section" aria-labelledby="equipo-heading">
-      <div class="container">
-        <div class="principle-card">
-          <div class="principle-main">
-            <span class="principle-kicker">Cómo trabajamos</span>
-            <h2 id="equipo-heading" class="principle-quote">
-              Trabajamos más por <strong>compañerismo</strong> que por jerarquía.
-            </h2>
-            <p class="principle-text">
-              Aunque cada cargo tiene tareas específicas, todos los miembros deben estar dispuestos a ayudar a otros cuando lo requieran y tengan la habilidad para hacerlo. Si alguien está con exámenes o saturado, el equipo respalda.
-            </p>
-          </div>
-          <div class="principle-side">
-            <span class="principle-side-num">1 equipo</span>
-            <span class="principle-side-label">Roles claros para organizarnos, apoyo mutuo para sacar todo adelante.</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= AVISO DE FLEXIBILIDAD ================= -->
-    <section class="section" style="padding-top: 0;" aria-labelledby="aviso-heading">
-      <div class="container">
-        <div class="flex-card">
-          <h2 id="aviso-heading" class="flex-title">
-            <span class="flex-dot" aria-hidden="true"></span>
-            Nota sobre la estructura 2027
-          </h2>
-          <p class="flex-text">
-            Algunos cargos pueden cambiar para la gestión 2027 (por ejemplo, Secretaria y Tesorero podrían incorporarse como puestos nuevos). Cualquier ajuste se comunicará apenas haya información confirmada.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= CIERRE Y LLAMADO A POSTULAR ================= -->
+    <!-- ================= CIERRE Y CÓMO POSTULAR ================= -->
     <section id="postular" class="section cta-section" aria-labelledby="postular-heading">
       <div class="container">
         <div class="cta-card">
-          <div class="cta-copy">
-            <span class="section-label">Postulación voluntaria</span>
-            <h2 id="postular-heading" class="cta-title">¿Te interesa sumarte?</h2>
-            <p class="cta-desc">
-              Si cursas 2.º o 4.º semestre y quieres participar en la Mesa Directiva 2027, puedes postular sin presión. No necesitas experiencia previa en directivas: aprendemos en el camino.
+          <div class="cta-header">
+            <span class="section-label">Canales oficiales</span>
+            <h2 id="postular-heading" class="section-title">¿Cómo postular a la Mesa Directiva 2027?</h2>
+            <p class="section-desc">
+              Tienes dos vías directas para manifestar tu interés. Indica tu nombre, semestre actual y el cargo (o cargos) que te interesan.
             </p>
           </div>
-          <div class="cta-actions">
-            <p class="cta-instagram-note">
-              Para postular, puedes enviar un mensaje al Instagram de la sociedad:
-            </p>
-            <!-- EDITAR: Verifica el enlace de Instagram y el usuario si cambia -->
-            <a href="https://www.instagram.com/socidain_univalle/" target="_blank" rel="noopener noreferrer" class="btn-cta-dark">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
-              </svg>
-              <span>@socidain_univalle</span>
-            </a>
+
+          <div class="cta-channels">
+            <div class="channel-box">
+              <div>
+                <span class="channel-kicker">Opción 01 · Mensaje directo</span>
+                <h3 class="channel-title">Instagram de SOCIDAIN</h3>
+                <p class="channel-desc">
+                  Envíanos un mensaje directo para postular. Además, en nuestro perfil puedes ver las actividades, talleres y eventos que la sociedad ya ha realizado.
+                </p>
+              </div>
+              <!-- EDITAR: Verifica el enlace de Instagram si cambia -->
+              <a href="https://www.instagram.com/socidain_univalle/" target="_blank" rel="noopener noreferrer" class="btn-cta-dark">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
+                </svg>
+                <span>@socidain_univalle</span>
+              </a>
+            </div>
+
+            <div class="channel-box">
+              <div>
+                <span class="channel-kicker">Opción 02 · Contacto directo</span>
+                <h3 class="channel-title">Hablar con el Ing. Alejandro Jiménez</h3>
+                <p class="channel-desc">
+                  También puedes conversar directamente con el ingeniero Alejandro Jiménez para comentarle que quieres ser parte de la mesa directiva 2027 y consultar cualquier duda. Puedes encontrarlo en su <strong>oficina en el Piso 9</strong>, de <strong>lunes a viernes de 9:00 am a 12:00 pm y de 3:00 a 5:00 pm</strong>.
+                </p>
+              </div>
+              <span class="channel-badge">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+                </svg>
+                Oficina Piso 9 · Lun a Vie: 9 am – 12 pm y 3 – 5 pm
+              </span>
+            </div>
           </div>
         </div>
       </div>
@@ -1526,13 +1906,13 @@
     </div>
   </footer>
 
-  <!-- ================= MODAL DE DETALLE ================= -->
+  <!-- ================= MODAL DETALLE DE CARGO ================= -->
   <div class="modal-backdrop" id="roleModal" role="dialog" aria-modal="true" aria-labelledby="modalRoleName" aria-hidden="true">
     <div class="modal-panel">
       <div class="modal-head">
         <div>
-          <span class="role-name-label" id="modalRoleArea"></span>
-          <h3 id="modalRoleName" style="font-size: 22px; font-weight: 600; margin-top: 2px;"></h3>
+          <span class="role-area-tag" id="modalRoleArea"></span>
+          <h3 id="modalRoleName" style="font-size: 21px; font-weight: 600; margin-top: 2px; line-height: 1.25;"></h3>
         </div>
         <button type="button" class="modal-close" id="closeModal" aria-label="Cerrar detalle">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -1542,11 +1922,10 @@
       </div>
 
       <div class="modal-metric" id="modalRoleMetric"></div>
+      <p class="modal-concept" id="modalRoleConcept"></p>
 
-      <div id="modalRoleNote" class="modal-note" style="display: none;"></div>
-
-      <p class="role-skill-label" style="margin-bottom: 10px;">Encargado de:</p>
-      <ul class="modal-list" id="modalRoleTasks"></ul>
+      <p class="modal-subtitle">Ejemplo concreto de lo que harás</p>
+      <div class="modal-example-box" id="modalRoleExample"></div>
 
       <div class="modal-meta">
         <span class="role-skill-label">Habilidad clave</span>
@@ -1554,7 +1933,7 @@
       </div>
 
       <a href="#postular" class="btn-cta-dark" id="modalApplyBtn" style="width: 100%; justify-content: center;">
-        Cómo postular por Instagram
+        Ver cómo postular
       </a>
     </div>
   </div>
@@ -1566,90 +1945,81 @@
       const ROLES_DATA = {
         presidente: {
           name: 'Presidente',
-          area: 'Liderazgo',
+          area: 'Dirección',
           metric: 'Coordinación',
-          skill: 'Gestión, comunicación y mediación',
-          note: '',
-          tasks: [
-            'Coordina actividades con docentes, profesionales externos y propuestas de los estudiantes (o propias).',
-            'Comunica resoluciones de la carrera que afecten a los estudiantes.',
-            'Media entre estudiantes y administrativos de la universidad.',
-            'Apoya proyectos, investigaciones y actividades estudiantiles.'
-          ]
+          concept: 'Es quien lidera la mesa directiva, representa oficialmente a SOCIDAIN ante la universidad y coordina la ejecución del plan de gestión junto a todas las secretarías.',
+          example: 'Convocar y dirigir el Consejo de Carrera, comunicando a los estudiantes las resoluciones y gestionando propuestas ante dirección académica.',
+          skill: 'Liderazgo y mediación',
+          reason: 'Tus respuestas muestran disposición para conducir el equipo, representar a la carrera y coordinar entre distintos frentes.'
         },
         vicepresidente: {
           name: 'Vicepresidente',
-          area: 'Liderazgo',
+          area: 'Dirección',
           metric: 'Respaldo',
+          concept: 'Trabaja en dupla con el presidente para asegurar el cumplimiento de metas, hacer seguimiento interno a las actividades y asumir la representación cuando el presidente no está disponible.',
+          example: 'Hacer seguimiento al avance de cada secretaría antes de una actividad importante y cubrir al presidente en reuniones cuando tenga choque de horario.',
           skill: 'Trabajo en dupla y seguimiento',
-          note: '',
-          tasks: [
-            'Apoya al presidente cuando está saturado o no disponible.',
-            'Colabora directamente con el presidente para alcanzar los objetivos de la gestión.'
-          ]
+          reason: 'Encajas en un rol estratégico de respaldo operativo, seguimiento de plazos y coordinación interna del equipo.'
         },
-        secretaria: {
-          name: 'Secretaria',
-          area: 'Gestión',
+        directiva: {
+          name: 'Secretario(a) de Directiva',
+          area: 'Gestión y Apoyo',
           metric: 'Orden',
-          skill: 'Organización de listas, formularios y Excel',
-          note: 'Aviso: Este puede ser un puesto nuevo en la gestión 2027.',
-          tasks: [
-            'Toma notas en las reuniones de la mesa directiva.',
-            'Organiza la información de la sociedad: listas, formularios y hojas de Excel.'
-          ]
-        },
-        tesorero: {
-          name: 'Tesorero',
-          area: 'Gestión',
-          metric: 'Finanzas',
-          skill: 'Administración ordenada y transparencia',
-          note: 'Aviso: Este puede ser un puesto nuevo en la gestión 2027.',
-          tasks: [
-            'Administra los ingresos de la sociedad.',
-            'Gestiona y controla los pagos de las actividades.'
-          ]
+          concept: 'Se encarga de la memoria institucional y el orden administrativo: registra acuerdos en reuniones y mantiene estructurados los documentos, listas y formularios de la sociedad.',
+          example: 'Tomar notas en cada reunión presencial o virtual para redactar el acta con responsables y mantener al día las listas y formularios de inscripción.',
+          skill: 'Organización de datos y documentación',
+          reason: 'Destacas por el orden, el manejo de registros y la capacidad de mantener clara la documentación del equipo.'
         },
         investigacion: {
-          name: 'Secretario de Investigación',
+          name: 'Secretario(a) de Investigación',
           area: 'Investigación',
           metric: 'Ciencia',
-          skill: 'Iniciativa y acompañamiento en investigación',
-          note: '',
-          tasks: [
-            'Se mantiene activo en investigación.',
-            'Puede iniciar investigaciones y dirigirlas.',
-            'Apoya a estudiantes de la carrera que están investigando.'
-          ]
+          concept: 'Promueve la actividad científica de la carrera: puede iniciar y dirigir líneas de investigación, además de orientar y conectar a estudiantes que estén desarrollando proyectos.',
+          example: 'Organizar un semillero o grupo de trabajo para desarrollar un proyecto aplicado en ciencia de datos y acompañarlo en su postulación a convocatorias o ferias científicas.',
+          skill: 'Iniciativa técnica y rigor',
+          reason: 'Tienes inclinación por el análisis, los proyectos técnicos y el impulso académico dentro de Ciencia de Datos.'
         },
-        interaccion: {
-          name: 'Secretario de Interacción',
-          area: 'Comunicación',
-          metric: 'Vocería',
-          skill: 'Expresión oral y trato con público',
-          note: '',
-          tasks: [
-            'Actúa como portavoz en actividades sociales.',
-            'Colabora en talleres y eventos guiando a speakers o estudiantes.',
-            'También puede ser portavoz de la sociedad en redes sociales.'
-          ]
+        rsu: {
+          name: 'Secretario(a) de Interacción Social y Responsabilidad Social Universitaria (RSU)',
+          area: 'Vinculación y Comunidad',
+          metric: 'Impacto',
+          concept: 'Coordina las acciones de Responsabilidad Social Universitaria (RSU), voluntariado e integración interna para fortalecer el vínculo de la carrera con la comunidad.',
+          example: 'Planificar y coordinar una jornada de voluntariado universitario o una actividad solidaria de convivencia con participación de estudiantes de la carrera.',
+          skill: 'Empatía y logística social',
+          reason: 'Te motiva generar impacto humano, organizar actividades solidarias y fortalecer la convivencia de la carrera.'
         },
-        difusion: {
-          name: 'Secretario de Difusión y Publicidad',
-          area: 'Comunicación',
-          metric: 'Contenido',
-          skill: 'Fotografía y edición de video',
-          note: '',
-          tasks: [
-            'Difunde a la sociedad por distintos canales.',
-            'Toma fotografías y video durante los eventos.',
-            'Requiere conocimientos de edición de video y fotografía.'
-          ]
+        relaciones: {
+          name: 'Secretario(a) de Relaciones',
+          area: 'Vinculación y Comunidad',
+          metric: 'Alianzas',
+          concept: 'Es el puente de comunicación con el entorno: gestiona el contacto con invitados, empresas, otras sociedades científicas y coordina la presencia y vocería externa de SOCIDAIN.',
+          example: 'Contactar e invitar a profesionales del sector de datos o IA para dictar charlas y coordinar su recepción y atención el día del evento.',
+          skill: 'Comunicación y networking',
+          reason: 'Se te da bien conectar con personas, gestionar contactos externos y representar a la sociedad con claridad.'
+        },
+        deportes: {
+          name: 'Secretario(a) de Deportes y Cultura',
+          area: 'Vinculación y Comunidad',
+          metric: 'Cultura',
+          concept: 'Fomenta el bienestar estudiantil y la identidad de la carrera mediante torneos deportivos, actividades recreativas y propuestas culturales a lo largo de la gestión.',
+          example: 'Organizar un campeonato relámpago deportivo entre semestres de la carrera o coordinar la participación estudiantil en una actividad cultural universitaria.',
+          skill: 'Convocatoria y organización',
+          reason: 'Te entusiasma mover a la comunidad fuera del aula, organizar encuentros recreativos y generar espíritu de carrera.'
+        },
+        vocales: {
+          name: 'Vocales',
+          area: 'Gestión y Apoyo',
+          metric: 'Soporte',
+          concept: 'Cumplen un rol flexible y clave: dan apoyo operativo a las distintas secretarías cuando hay mayor carga de trabajo y funcionan como enlace directo con las inquietudes de los estudiantes.',
+          example: 'Apoyar en la logística el día de un taller o evento (control de ingreso, acomodo de sala y orientación a los participantes).',
+          skill: 'Versatilidad y apoyo',
+          reason: 'Tu perfil versátil encaja muy bien para apoyar donde más se necesite y aprender cómo funciona toda la directiva.'
         }
       };
 
+      /* ================= NAVBAR ACTIVO ================= */
       const navLinks = document.querySelectorAll('.nav-link');
-      const sections = ['inicio', 'cargos', 'orientador', 'equipo', 'postular']
+      const sections = ['inicio', 'quienes', 'beneficios', 'cargos', 'reuniones', 'orientador', 'postular']
         .map(id => document.getElementById(id))
         .filter(Boolean);
 
@@ -1669,63 +2039,22 @@
               });
             }
           });
-        }, { rootMargin: '-35% 0px -55% 0px' });
+        }, { rootMargin: '-32% 0px -58% 0px' });
 
         sections.forEach(sec => navObserver.observe(sec));
       }
 
+      /* ================= MODAL DE DETALLE ================= */
       const roleCards = document.querySelectorAll('.role-card');
-      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-      if (!prefersReduced && 'IntersectionObserver' in window) {
-        const cardObserver = new IntersectionObserver((entries, obs) => {
-          entries.forEach(entry => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add('is-visible');
-              obs.unobserve(entry.target);
-            }
-          });
-        }, { threshold: 0.12 });
-
-        roleCards.forEach(card => cardObserver.observe(card));
-      } else {
-        roleCards.forEach(card => card.classList.add('is-visible'));
-      }
-
-      const filterBtns = document.querySelectorAll('.filter-btn');
-      const rolesGrid = document.getElementById('rolesGrid');
-
-      function applyFilter(area) {
-        filterBtns.forEach(btn => {
-          const isMatch = btn.dataset.filter === area;
-          btn.classList.toggle('is-active', isMatch);
-          btn.setAttribute('aria-pressed', String(isMatch));
-        });
-
-        rolesGrid.classList.toggle('is-filtered', area !== 'todos');
-
-        roleCards.forEach(card => {
-          const show = area === 'todos' || card.dataset.area === area;
-          card.classList.toggle('is-hidden', !show);
-          if (show) {
-            card.classList.add('is-visible');
-          }
-        });
-      }
-
-      filterBtns.forEach(btn => {
-        btn.addEventListener('click', () => applyFilter(btn.dataset.filter));
-      });
-
       const modal = document.getElementById('roleModal');
       const closeModalBtn = document.getElementById('closeModal');
       const modalApplyBtn = document.getElementById('modalApplyBtn');
       const modalRoleArea = document.getElementById('modalRoleArea');
       const modalRoleName = document.getElementById('modalRoleName');
       const modalRoleMetric = document.getElementById('modalRoleMetric');
-      const modalRoleTasks = document.getElementById('modalRoleTasks');
+      const modalRoleConcept = document.getElementById('modalRoleConcept');
+      const modalRoleExample = document.getElementById('modalRoleExample');
       const modalRoleSkill = document.getElementById('modalRoleSkill');
-      const modalRoleNote = document.getElementById('modalRoleNote');
 
       let lastFocusedEl = null;
 
@@ -1737,21 +2066,9 @@
         modalRoleArea.textContent = data.area;
         modalRoleName.textContent = data.name;
         modalRoleMetric.textContent = data.metric;
+        modalRoleConcept.textContent = data.concept;
+        modalRoleExample.textContent = data.example;
         modalRoleSkill.textContent = data.skill;
-
-        if (data.note) {
-          modalRoleNote.textContent = data.note;
-          modalRoleNote.style.display = 'block';
-        } else {
-          modalRoleNote.style.display = 'none';
-        }
-
-        modalRoleTasks.innerHTML = '';
-        data.tasks.forEach(task => {
-          const li = document.createElement('li');
-          li.textContent = task;
-          modalRoleTasks.appendChild(li);
-        });
 
         modal.classList.add('is-open');
         modal.setAttribute('aria-hidden', 'false');
@@ -1789,73 +2106,121 @@
         }
       });
 
+      /* ================= TEST ANALÍTICO DE ROL ================= */
       const quizOpts = document.querySelectorAll('.quiz-opt');
       const quizResult = document.getElementById('quizResult');
-      const quizResultRoles = document.getElementById('quizResultRoles');
+      const quizResultStatus = document.getElementById('quizResultStatus');
+      const quizResultMain = document.getElementById('quizResultMain');
+      const quizResultReason = document.getElementById('quizResultReason');
+      const quizBars = document.getElementById('quizBars');
+      const quizProgressFill = document.getElementById('quizProgressFill');
+      const quizProgressText = document.getElementById('quizProgressText');
       const resetQuizBtn = document.getElementById('resetQuiz');
       const jumpSuggestedBtn = document.getElementById('jumpSuggested');
 
-      const answers = { q1: null, q2: null, q3: null };
+      const answers = { q1: null, q2: null, q3: null, q4: null, q5: null };
 
-      function updateQuizResult() {
+      function parseWeights(str) {
+        const map = {};
+        str.split(',').forEach(pair => {
+          const [role, val] = pair.split(':');
+          if (role && val) map[role.trim()] = Number(val);
+        });
+        return map;
+      }
+
+      function updateAnalytics() {
         roleCards.forEach(card => card.classList.remove('is-suggested'));
 
-        const answeredKeys = Object.values(answers).filter(Boolean);
-        if (answeredKeys.length === 0) {
+        const answeredList = Object.values(answers).filter(Boolean);
+        const count = answeredList.length;
+
+        quizProgressFill.style.width = `${(count / 5) * 100}%`;
+        quizProgressText.textContent = `${count} de 5 respondidas`;
+
+        if (count === 0) {
           quizResult.classList.remove('is-open');
           return;
         }
 
         const scores = {};
-        answeredKeys.forEach(roleList => {
-          roleList.forEach(role => {
-            scores[role] = (scores[role] || 0) + 1;
+        Object.keys(ROLES_DATA).forEach(k => { scores[k] = 0; });
+
+        answeredList.forEach(weightMap => {
+          Object.entries(weightMap).forEach(([role, pts]) => {
+            if (role in scores) scores[role] += pts;
           });
         });
 
-        const sorted = Object.entries(scores).sort((a, b) => b[1] - a[1]);
-        const maxScore = sorted[0][1];
-        const topRoles = sorted
-          .filter(([, score]) => score === maxScore)
-          .slice(0, 2)
-          .map(([role]) => role);
+        const sorted = Object.entries(scores)
+          .filter(([, pts]) => pts > 0)
+          .sort((a, b) => b[1] - a[1]);
 
-        topRoles.forEach(roleKey => {
+        if (sorted.length === 0) return;
+
+        const top3 = sorted.slice(0, 3);
+        const totalTop = top3.reduce((acc, [, pts]) => acc + pts, 0) || 1;
+        const primaryKey = top3[0][0];
+        const secondaryKey = top3[1] ? top3[1][0] : null;
+
+        [primaryKey, secondaryKey].filter(Boolean).forEach(roleKey => {
           const card = document.querySelector(`.role-card[data-role="${roleKey}"]`);
           if (card) card.classList.add('is-suggested');
         });
 
-        const names = topRoles.map(key => `<strong>${ROLES_DATA[key].name}</strong>`);
-        const prefix = answeredKeys.length < 3
-          ? 'Por ahora te sugerimos mirar: '
-          : 'Según tus respuestas, podrías encajar en: ';
+        quizResultStatus.textContent = count < 5
+          ? `Resultado parcial (${count}/5 preguntas)`
+          : 'Perfil analítico completo (5/5)';
 
-        quizResultRoles.innerHTML = prefix + names.join(' o ');
+        const primaryName = ROLES_DATA[primaryKey].name;
+        const secondaryText = secondaryKey
+          ? ` <span style="opacity:0.75; font-size:0.72em;">· Alternativa: ${ROLES_DATA[secondaryKey].name}</span>`
+          : '';
+
+        quizResultMain.innerHTML = `Tu mejor opción: <strong>${primaryName}</strong>${secondaryText}`;
+        quizResultReason.textContent = ROLES_DATA[primaryKey].reason;
+
+        quizBars.innerHTML = '';
+        top3.forEach(([roleKey, pts]) => {
+          const pct = Math.round((pts / totalTop) * 100);
+          const item = document.createElement('div');
+          item.className = 'quiz-bar-item';
+          item.innerHTML = `
+            <div class="quiz-bar-head">
+              <span>${ROLES_DATA[roleKey].name}</span>
+              <span class="quiz-bar-pct">${pct}%</span>
+            </div>
+            <div class="quiz-bar-track">
+              <div class="quiz-bar-fill" style="width:${pct}%"></div>
+            </div>
+          `;
+          quizBars.appendChild(item);
+        });
+
         quizResult.classList.add('is-open');
       }
 
       quizOpts.forEach(opt => {
         opt.addEventListener('click', () => {
           const q = opt.dataset.q;
-          const group = document.querySelectorAll(`.quiz-opt[data-q="${q}"]`);
-          group.forEach(btn => btn.setAttribute('aria-pressed', 'false'));
+          document.querySelectorAll(`.quiz-opt[data-q="${q}"]`).forEach(btn => {
+            btn.setAttribute('aria-pressed', 'false');
+          });
           opt.setAttribute('aria-pressed', 'true');
-
-          answers[q] = opt.dataset.roles.split(',');
-          updateQuizResult();
+          answers[q] = parseWeights(opt.dataset.weights);
+          updateAnalytics();
         });
       });
 
       resetQuizBtn.addEventListener('click', () => {
-        answers.q1 = null;
-        answers.q2 = null;
-        answers.q3 = null;
+        Object.keys(answers).forEach(k => { answers[k] = null; });
         quizOpts.forEach(btn => btn.setAttribute('aria-pressed', 'false'));
-        updateQuizResult();
+        updateAnalytics();
       });
 
       jumpSuggestedBtn.addEventListener('click', () => {
-        applyFilter('todos');
+        const allRadio = document.getElementById('f-todos');
+        if (allRadio) allRadio.checked = true;
       });
     })();
   </script>
